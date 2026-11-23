@@ -1,6 +1,7 @@
 # rustow — default configuration
 # Docs: https://github.com/AhmedOsman101/Rustow
 # Precedence: CLI flags > env vars (DOTFILES_DIR, DOTFILES_TARGET) > this file.
+"$schema" = "https://raw.githubusercontent.com/AhmedOsman101/Rustow/refs/heads/main/schema.json"
 
 # Stow directory; its direct subdirectories are the packages.
 source = "$HOME/dotfiles/Configs"
@@ -52,3 +53,6 @@ diff_tool = "meld {left} {right}"
 #   overwrite — target is deleted; symlink to the package's version
 #   adopt     — target's content is moved into the package; symlink
 on_conflict = "prompt"
+
+[package.snapper.root]
+"configs/root" = "/etc/snapper/configs/root"
