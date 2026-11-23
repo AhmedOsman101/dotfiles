@@ -1,4 +1,3 @@
-
 ## ENVIRONMENT ----------------------------------------------------
 
 ## All key-value pairs in the [env] section will be added as environment variables for any process spawned
@@ -9,12 +8,11 @@ WINIT_X11_SCALE_FACTOR = "1.0"
 
 ## WINDOW ---------------------------------------------------------
 [window]
-position = "None"
 dynamic_padding = true
-decorations = "full"
+decorations = "none"
 opacity = 1.0
 blur = true
-startup_mode = "Fullscreen"
+startup_mode = "Maximized"
 dynamic_title = true
 class = { instance = "Alacritty", general = "Alacritty" }
 decorations_theme_variant = "None"
@@ -86,7 +84,7 @@ prefer_egl = false
 
 ## You can set shell.program to the path of your favorite shell, e.g. /bin/zsh.
 ## Entries in shell.args are passed as arguments to the shell.
-#shell = { program = "/bin/zsh", args = ["--login"] }
+# shell = { program = "/bin/zsh", args = ["--login"] }
 
 ## Directory the shell is started in. When this is unset, or "None",
 ## the working directory of the parent process will be used.
@@ -105,4 +103,4 @@ ipc_socket = true
 ## GENERAL --------------------------------------------------------
 
 ## Import additional configuration files.
-import = ["~/.config/alacritty/colors.toml", "~/.config/alacritty/fonts.toml"]
+import = ["./colors.toml", "./fonts.toml"]

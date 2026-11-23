@@ -64,3 +64,68 @@
   tags: [onboarding,issue-28,config-editor,editor-allowlist,debounce]
   project: pass-gui
   fact: #28: ConfigValidator.validateText + Config.replaceText write raw TOML verbatim; Save only when valid and dirty; $EDITOR honored only for a conservative GUI-editor allowlist (flags ignored), else system association via new Neu.openPath; file manager opens parent dir; refDebounced 300ms; delegate commit/push/close to zero-findings senior-reviewer (as #27).
+
+- id: decisions-012
+  date: 2026-11-19
+  tags: [askpass,security,issue-45,in-app-prompt]
+  project: pass-gui
+  fact: pass-gui askpass policy: system helpers only (Linux zenity/kdialog/yad/ssh-askpass/x11-ssh-askpass; macOS osascript/ssh-askpass). No in-app password prompt, env-var bridge, temp secret file or FIFO — user rejected as a security risk. #45 hides Run for me when no helper exists.
+
+- id: decisions-013
+  date: 2026-11-19
+  tags: [onboarding,issue-29,gpg-keys,passphrase,stream-box]
+  project: pass-gui
+  fact: #29: Gpg service gains createKey/importKey via Neu.spawn; quick-generate-key with default default <expiry>, passphrase via stdin only and [passphrase hidden] in display; picker + armored paste import; inline Zod form schema; default keyring only; auto recheck; no .gpg-id (that is #30). Human review required (review delegation was only #27/#28).
+
+- id: decisions-014
+  date: 2026-11-19
+  tags: [pass-gui, issue-29, gpg, onboarding, keys-step]
+  project: pass-gui
+  fact: #29: GpgService exposes pure command builders (createKeyCommand/importFileCommand/importTextCommand) returning {args, stdin, display} plus runKeyCommand via Neu.spawn; passphrase/key material stays in stdin only, display built with buildDisplayCommand + SECRET_MASK. KeysStep is a single onboarding component (inline Zod, shared StreamBox run state). Awaiting human review — no commit/close.
+
+- id: decisions-015
+  date: 2026-11-19
+  tags: [pass-gui, issue-29, review-gate, authorization, shipped]
+  project: pass-gui
+  fact: For #29 the user explicitly re-authorized (2026-11-20) a zero-findings senior-reviewer delegation; exercised after two review rounds (F1 reentrancy lock, F2 real GPG exit code), committed as aa9603b, pushed and issue auto-closed by the 'closes #29' footer. Other tickets still need explicit human approval.
+
+- id: decisions-016
+  date: 2026-11-20
+  tags: [rustow,root-targeting,ux,config,trailing-slash]
+  project: rustow
+  fact: rustow root mapping kind must come from the source path's actual filesystem type (dir vs file), never from a trailing slash in config keys/values; slashes are cosmetic and normalized. ADR 0001 amended 2026-11-20 accordingly.
+
+- id: decisions-017
+  date: 2026-11-20
+  tags: [rustow,v0.2.0,review,authorization,push]
+  project: rustow
+  fact: For rustow v0.2.0 execution, the user authorized commit + push + issue-close without further confirmation once the senior-review verdict is clean (2026-11-20). Note: repo has no open GitHub issues to close; branch v0.2.0 was pushed, PR creation left to the operator.
+
+- id: decisions-018
+  date: 2026-11-20
+  tags: [rustow,releases,tags,release-please,convention]
+  project: rustow
+  fact: rustow release tags must be plain vX.Y.Z (no component prefix). Config uses include-v-in-tag=true + include-component-in-tag=false; alias tags v0.1.3/v0.1.4/v0.2.0 were pushed pointing at the same commits as rustow-v* tags so release-please can find the previous release.
+
+- id: decisions-019
+  date: 2026-11-21
+  tags: [onboarding,issue-21,meta-issue,subagent-driven-development,review-gate]
+  project: pass-gui
+  fact: Onboarding epic: finish #30/#31/#32 using subagent-driven-development (fresh implementer + spec/quality task review + fix loops + final whole-branch review). #21 meta issue stays OPEN until the user explicitly says to close it. For #30-32 no commit/push/close without human approval (delegation was only #27/#28); adapt SDD so implementers do not commit.
+
+- id: decisions-onboarding-revisit-flag
+  date: 2026-11-21
+  tags: [onboarding, settings, revisit, redirect, done-step]
+  project: onboarding-final-tasks
+  fact: pass-gui onboarding re-entry (task #32): Settings 'Run setup again' → /onboarding?revisit=1; reverse redirect in onboarding.vue skips when route.query.revisit present; Done step has 'Enter app' button → router.replace('/'). Query-flag mechanism chosen over in-app state flag: stateless, smallest change; normal completion (no flag) unchanged.
+
+- id: decisions-020
+  date: 2026-11-21
+  tags: [pass-gui, onboarding, review, store-step]
+  fact: Pass GUI whole-branch review done (base 12e6c8a, detached HEAD): Ready to merge — #30 (StoreStep.vue + store-repair.ts) and #31 (StoreStep extension) and #32 (onboarding.vue/settings.vue) all meet their briefs, cited by file:line; mask typecheck exit 0 (re-run by reviewer). Settings 'Run setup again' → /onboarding?revisit=1; reverse redirect skips on ?revisit=1; Done step offers Enter app (onboarding.vue:228-237, 160-162). Carried minors triaged DEFER: M30.1 contextually inapplicable; M30.2 brief permits stderr in <pre>; M30.3 buttons unreachable when storePath null + handlers no-op; M30.4 keyLabel duplication brief-sanctioned; M31.1 detection omits getGpgHome (needs path-matched fix); M31.2 banner 'repairs' vs glossary 'Remediation action'; #32 link adjudicated. New minor: STORE_SCAN_FAILED has no Store-step remediation UI (subtitle reads 'no blocking issues').
+
+- id: decisions-021
+  date: 2026-11-21
+  tags: [pass-gui,onboarding,store-step,revisit,store-repair,merge]
+  project: pass-gui
+  fact: pass-gui onboarding final tasks (#30/#31/#32): unknown-recipient replacement key uses a Gpg.listSecretKeys() Select picker; 'Run setup again' uses /onboarding?revisit=1 with reverse-redirect skip and Done-step 'Enter app'. All reviews clean. Merged locally to main (fast-forward) on user approval; original session then amended the merge to include its neutralino.config.json change, so main is now d909054 (worktree branch onboarding-final-tasks still at 5809195). NOT pushed; #21/#30/#31/#32 remain OPEN. Session moved back to original repo main checkout.

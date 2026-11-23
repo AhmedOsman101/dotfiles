@@ -1,5 +1,5 @@
 modelRoles:
-  default: omniroute/kc/kilo-auto/free:xhigh
+  default: omniroute/auto/best-free:xhigh
   web: web/public
   image: openrouter/google/gemini-3-pro-image
 symbolPreset: unicode

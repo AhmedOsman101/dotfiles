@@ -1,7 +1,7 @@
 [source]
-name=QEMU Session
+name=QEMU System
 type=libvirt
-uri=qemu+unix:///session
+uri=qemu+unix:///system
 save-on-quit=true
 
 [display 2055ebe2-f8ea-4cc2-ba2c-faf5d332aa53]
@@ -9,6 +9,11 @@ last-seen-name=VoidLinux
 uuid=2055ebe2-f8ea-4cc2-ba2c-faf5d332aa53
 acceleration-3d=false
 run-in-bg=false
-access-last-time=1793638225314569
-access-ntimes=17
+access-last-time=1795127624561122
+access-ntimes=21
 
+[display 53ea58f6-0e49-4196-9837-ec22c452a85b]
+last-seen-name=win11
+uuid=53ea58f6-0e49-4196-9837-ec22c452a85b
+access-last-time=1795112758829297
+access-ntimes=1

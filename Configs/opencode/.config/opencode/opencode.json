@@ -226,6 +226,22 @@
       "type": "local",
       "command": ["/home/othman/.local/bin/headroom", "mcp", "serve"],
       "enabled": true
+    },
+    "qemu-void": {
+      "type": "local",
+      "command": [
+        "/home/othman/.venvs/qemu-mcp/bin/python",
+        "/home/othman/programs/mcp-qemu-vm/server.py"
+      ],
+      "environment": {
+        "VM_HOST": "192.168.122.187",
+        "VM_USER": "othman",
+        "VM_PORT": "22",
+        "VM_DISPLAY": ":0",
+        "VM_IDENTITY": "/home/othman/.ssh/id_ed25519",
+        "VM_LOCALE": "C.UTF-8"
+      },
+      "enabled": false
     }
   },
   "plugins": [

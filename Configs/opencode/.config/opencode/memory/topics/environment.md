@@ -44,6 +44,33 @@
   fact: pass-gui pins @neutralinojs/lib to the GitHub fork github:AhmedOsman101/neutralino.js#pnpm (see root package.json + pnpm-lock.yaml codeload tarball). The fork's package.json version is 6.9.0 — identical to stock npm 6.9.0 — so the version number alone cannot tell fork from npm; do not flag a fork->npm swap based on version alone. 'pnpm update' bumps many resolved versions in node_modules but package.json uses caret ranges, so the fork spec stays; if the lockfile is reverted, node_modules drift is local-only.
 
 - id: environment-009
-  date: 2026-11-19
-  tags: [libvirt, gnome-boxes, void-linux, samba, vm-network, runit]
-  fact: Both VMs live on qemu:///system: win11 and voidlinux (disk /var/lib/libvirt/images/voidlinux). Boxes source uri=qemu+unix:///system; session connection empty. Boxes needed its own lowercase 'gnome-boxes' dir pool (stale capitalized 'Gnome Boxes' pool caused 'Storage source conflict'; fixed by destroy+undefine). voidlinux NIC switched from SLIRP to libvirt 'default' NAT network; IP 192.168.122.187. Host Samba shares /home/othman/Public as \\192.168.122.1\vm bound to virbr0+loopback, user othman (password user-managed). Void uses runit NOT systemd: x-systemd.automount is ignored and boot skips _netdev mounts, so auto-mount is via /etc/NetworkManager/dispatcher.d/99-vm-share (mounts on eth0 up) with creds /etc/samba-vm.creds. win11 maps the same share as Y: (Z: is WebDAV). QEMU guest agent works in voidlinux via virsh guest-exec. othman is in libvirt group; sudo -A works.
+  date: 2026-11-20
+  tags: [samba, virbr0, boot-order, cifs]
+  fact: Host Samba share vm -> /home/othman/Public bound to virbr0+loopback. Gotcha: at boot smbd sometimes bound only to 127.0.0.1 (guest got CIFS error 111); fixed by restarting smb and adding systemd drop-in /etc/systemd/system/smb.service.d/10-after-libvirt.conf (Wants/After network-online.target libvirtd.service). Verify with ss -tlnp | grep 445. Void guest mounts via NM dispatcher 99-vm-share (verified visible in VM).
+
+- id: environment-010
+  date: 2026-11-20
+  tags: [vm, voidlinux, shared-folder, vmshare, public, pass-gui]
+  fact: Void Linux guest paths: VM `~/Desktop/shared` is a symlink to `/mnt/vmshare`, which maps to the host's `~/Public` (used for pass-gui test binaries/logs). `mask build --dev` syncs built binaries straight into `~/Public/pass-gui`;share refresh can lag a few seconds, so re-check mtime before assuming it is stale. Do not manually upload binaries via qemu-void ssh_upload when the build already syncs them.
+
+- id: environment-011
+  date: 2026-11-20
+  tags: [vm, voidlinux, pass-gui, test.sh, sudo, askpass, testing]
+  fact: pass-gui VM testing caveat: ~/Public/pass-gui/test.sh runs `sudo mv /usr/bin/gpg /usr/bin/gpg.hidden` first, which caches the sudo timestamp for the user. Subsequent app `sudo -A` calls are then already authenticated and zenity never prompts, so it cannot be used to verify the askpass flow. Add `sudo -k` before launching the app for a faithful test. This cached timestamp also explains apparent 'no password prompt' reports — do not misdiagnose it as an app defect.
+
+- id: environment-012
+  date: 2026-11-20
+  tags: [ai-job-search,opencode,migration,profile,setup]
+  project: ai-job-search
+  fact: Private fork at /home/othman/work/forks/ai-job-search is now OpenCode-native: .claude/ -> .opencode/ (skills, 12 commands, 3 subagents with mode:subagent + permissions frontmatter), CLAUDE.md -> PROFILE.md, new opencode.jsonc loads PROFILE.md via `instructions` and has NO permissions block (global cc-safety-net covers it). Gmail/Notion MCPs deliberately skipped. /setup was intentionally NOT run - profile files still [PLACEHOLDER] despite real CV/LinkedIn/diplomas in documents/. Upstream CI/tests are stale and intentionally ignored (user uses the tool, doesn't develop it).
+
+- id: environment-013
+  date: 2026-11-20
+  tags: [ai-job-search,egypt,cairo,profile,setup,language-gate]
+  project: ai-job-search
+  fact: User of the ai-job-search fork is based in Egypt (Cairo per CV). Profile files are still placeholders; /setup is pending. Egypt-relevant setup: declare Arabic + English in the Languages table (undeclared language = hard FAIL in 04-job-evaluation.md Language Gate), record citizenship/work-authorization and visa-sponsorship constraints in the Eligibility Gate, fill [YOUR_COUNTRY]/[YOUR_CITY]/[YOUR_JOB_BOARD] in search-queries.md for the Egyptian/Gulf market.
+
+- id: environment-014
+  date: 2026-11-21
+  tags: [opencode,models,credits,subagents,pnpm]
+  fact: In this environment paid OpenCode model IDs fail with 'Insufficient balance' (e.g. opencode/gpt-6.2-sol); free-tier opencode/tidepool-alpha-free works for implementer/reviewer subagents. pnpm is not on subagent PATH; prefix with /home/othman/.local/share/mise/installs/pnpm/12.21.0/ when running mask.

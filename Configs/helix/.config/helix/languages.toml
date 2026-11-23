@@ -206,6 +206,23 @@ formatter = { command = "biome", args = [
   "--stdin-file-path=file.tsx",
 ] }
 
+# --- Vue --- #
+[[language]]
+name = "vue"
+roots = ["deno.json", "deno.jsonc", "package.json"]
+language-servers = [
+  "vuels",
+  "biome-lsp-proxy",
+  "scls"
+]
+formatter = { command = "biome", args = [
+  "check",
+  "--fix",
+  "--config-path",
+  "/home/othman/.config/biome/biome.json",
+  "--stdin-file-path=file.vue",
+] }
+
 # --- Rust --- #
 [[language]]
 name = "rust"

@@ -10,3 +10,4 @@
 ## Session summaries
 
 - `sessions/YYYY-MM-DD_slug-NN.md` - distilled record of significant work sessions
+- `topics/tools.md` - tools entries
