@@ -227,13 +227,15 @@
       "command": ["/home/othman/.local/bin/headroom", "mcp", "serve"],
       "enabled": true
     },
-    "qemu-void": {
+    "qemu-multi": {
       "type": "local",
       "command": [
         "/home/othman/.venvs/qemu-mcp/bin/python",
-        "/home/othman/programs/mcp-qemu-vm/server.py"
+        "/home/othman/programs/mcp-qemu-vm-multi/server.py"
       ],
       "environment": {
+        "VM_NAME": "voidlinux",
+        "VM_CONFIG": "/home/othman/.config/mcp-qemu-vm/vms.json",
         "VM_HOST": "192.168.122.187",
         "VM_USER": "othman",
         "VM_PORT": "22",
@@ -241,7 +243,7 @@
         "VM_IDENTITY": "/home/othman/.ssh/id_ed25519",
         "VM_LOCALE": "C.UTF-8"
       },
-      "enabled": false
+      "enabled": true
     }
   },
   "plugins": [

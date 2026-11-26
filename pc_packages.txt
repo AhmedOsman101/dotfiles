@@ -4,6 +4,8 @@ advancecomp
 advcpmv
 adw-gtk-theme
 age
+ai.storyteller.artcraft-launcher
+ai.storyteller.vectorcraft
 alacritty
 alsa-plugins
 alsa-tools
@@ -55,7 +57,6 @@ bluez
 bluez-utils
 blurhash-cli
 bridge-utils
-bruno-bin
 btop
 btrfs-progs
 cadaver
@@ -161,6 +162,7 @@ gvfs-mtp
 gvfs-smb
 helix-git
 helixbinhx
+hex-bin
 hexyl
 htop
 hyperfine
@@ -273,6 +275,7 @@ nextdns
 nginx
 nm-connection-editor
 nomacs
+nsis
 ntfs-3g
 nushell
 nvidia-470xx-dkms
@@ -298,6 +301,7 @@ otf-font-awesome
 packettracer
 pacman-contrib
 pacui-git
+pamixer
 pandoc-bin
 pandoc-crossref
 partitionmanager
@@ -388,6 +392,7 @@ shlorem
 slides
 smartmontools
 smassh-bin
+snapper
 sof-firmware
 sox
 speedtest-cli
@@ -401,6 +406,7 @@ sublime-text-4
 swtpm
 sxhkd
 syntaqlite
+t3code-bin
 tableplus
 taplo-cli
 tcpdump
@@ -443,6 +449,7 @@ vim
 vim-language-server
 vim-sxhkdrc-git
 virt-manager
+virt-viewer
 virtualbox
 visual-studio-code-bin
 vkbasalt
@@ -453,12 +460,15 @@ vscode-css-languageserver
 vscode-html-languageserver
 vscode-json-languageserver
 vue-language-server
+vulkan-mesa-layers
 vulkan-nouveau
+vulkan-swrast
 watchexec
 wavemon
 wget
 whisper-cpp
 wild
+wine
 wireless-regdb
 wireless_tools
 wireplumber

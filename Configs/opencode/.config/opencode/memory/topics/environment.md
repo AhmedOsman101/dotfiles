@@ -48,11 +48,6 @@
   tags: [samba, virbr0, boot-order, cifs]
   fact: Host Samba share vm -> /home/othman/Public bound to virbr0+loopback. Gotcha: at boot smbd sometimes bound only to 127.0.0.1 (guest got CIFS error 111); fixed by restarting smb and adding systemd drop-in /etc/systemd/system/smb.service.d/10-after-libvirt.conf (Wants/After network-online.target libvirtd.service). Verify with ss -tlnp | grep 445. Void guest mounts via NM dispatcher 99-vm-share (verified visible in VM).
 
-- id: environment-010
-  date: 2026-11-20
-  tags: [vm, voidlinux, shared-folder, vmshare, public, pass-gui]
-  fact: Void Linux guest paths: VM `~/Desktop/shared` is a symlink to `/mnt/vmshare`, which maps to the host's `~/Public` (used for pass-gui test binaries/logs). `mask build --dev` syncs built binaries straight into `~/Public/pass-gui`;share refresh can lag a few seconds, so re-check mtime before assuming it is stale. Do not manually upload binaries via qemu-void ssh_upload when the build already syncs them.
-
 - id: environment-011
   date: 2026-11-20
   tags: [vm, voidlinux, pass-gui, test.sh, sudo, askpass, testing]
@@ -74,3 +69,13 @@
   date: 2026-11-21
   tags: [opencode,models,credits,subagents,pnpm]
   fact: In this environment paid OpenCode model IDs fail with 'Insufficient balance' (e.g. opencode/gpt-6.2-sol); free-tier opencode/tidepool-alpha-free works for implementer/reviewer subagents. pnpm is not on subagent PATH; prefix with /home/othman/.local/share/mise/installs/pnpm/12.21.0/ when running mask.
+
+- id: environment-010
+  date: 2026-11-23
+  tags: [samba, repair-script, virbr0, cifs, void-vm]
+  fact: Repair script for the host->Void shared folder: ~/test/setup-vm-samba.sh (executable; run with sudo -A available). It restarts smbd if it is only bound to 127.0.0.1, verifies virbr0/192.168.122.1:445, starts the VM if needed, remounts //192.168.122.1/vm in the guest via qemu guest agent, and installs drop-in /etc/systemd/system/smb.service.d/10-after-libvirt.conf with ExecStartPre waiting for virbr0. Root cause of recurring failure: smbd starts before libvirt creates virbr0 and binds only to loopback. Verified working 2026-11-23.
+
+- id: environment-015
+  date: 2026-11-26
+  tags: [windows10-backup, sdc1, lean11, migration]
+  fact: Windows 10 profile backed up from /dev/sda3 to E: (/dev/sdc1 mounted at /tmp/opencode/games) in ~/games/backup with a C:\-mirrored layout (Users\othman\...), 3.6 GB, verified 2026-11-26. Includes Desktop/Documents/Pictures/Videos/Saved Games, dotfiles, scripts, ALL .config + all home dot-configs, Downloads minus the 5.8 GB Win10 ISO, plus selected AppData configs (helix, Zed, Everything, UniGetUI, qBittorrent Local+Roaming). Excluded by user choice: Thorium profile, VS Code, OpenCode Local/Roaming, Tencent/BlueStacks, caches, NVIDIA/Python/PowerToys. Manifest at /tmp/opencode/games/backup-info.txt (outside the mirror). Windows partition mounted read-only at /tmp/opencode/win10 for inspection.

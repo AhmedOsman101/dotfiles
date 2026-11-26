@@ -24,7 +24,7 @@
   "animations": true,
   "attention": {
     "notifications": true,
-    "volume": 0.9999999999999999,
+    "volume": 0.4,
     "sound": true
   }
 }
