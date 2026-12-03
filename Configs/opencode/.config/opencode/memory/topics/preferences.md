@@ -15,3 +15,45 @@
   date: 2026-11-19
   tags: [web-research,browse,cloudflare]
   fact: If ddg-search fetch hits a Cloudflare/403 page, use the browse MCP tools instead of retrying or asking the user to paste the page.
+
+- id: preferences-004
+  date: 2026-11-26
+  tags: [advice-style, privacy-tweaks, lean11, autonomy]
+  fact: When advising othman on system/privacy tweaks, do not be paternalistic or label his choices 'extreme'. Present each option neutrally with its cost/benefit and let him choose. He considers smartscreen-apps-off, smartscreen-edge-off, hibernation-off (fast startup breaks dual boot) and edge-bing-ad-free perfectly sane and wants them kept. For lean11 recipe reports he wants todo-style markdown checklists with an 'enable/keep' section and a 'remove' section that he can tick himself.
+
+- id: preferences-005
+  date: 2026-11-26
+  tags: [file-location, reports, working-directory]
+  fact: othman wants new report/output files written in the current working directory (default: /home/othman/programs/lean11-0.1.1-linux-x86_64) instead of ~/Documents. Both existing reports (Win11-ISO-comparison-and-lean11-daily-driver.md and lean11-daily-driver-checklist.md) are present there.
+
+- id: preferences-006
+  date: 2026-11-26
+  tags: [browser, helium, thorium, chromium, ungoogled-chromium, sync, floccus, git]
+  fact: User runs Thorium Browser (thorium-browser-avx2, Chromium-based) on Linux and is moving to Helium (ungoogled-chromium based); wants cross-device sync between phone and PC. Chose Floccus with Git-over-HTTPS for bookmarks and also wants browsing history sync (Floccus cannot do history).
+
+- id: preferences-007
+  date: 2026-11-27
+  tags: [data-recovery,rsync,backups,blocking-jobs,no-timeout]
+  fact: For data rescue the user wants file-level copies of actual files (rsync), never raw block images that waste space on unallocated sectors; prefers the copy to block boot before the desktop loads, with no timeout, rather than running in the background.
+
+- id: preferences-008
+  date: 2026-12-01
+  tags: [shell,yes,yes.sh,cpu]
+  fact: Use /home/othman/scripts/yes.sh instead of /usr/bin/yes in pipelines that need infinite 'y' input (e.g. sdkmanager prompts) — user says it uses less CPU.
+
+- id: preferences-009
+  date: 2026-12-01
+  tags: [builds,github-actions,ci,local-machine]
+  fact: For NuvioMobile-Enhanced (and similar heavy KMP/Android builds), prefer running full APK builds on GitHub Actions rather than locally: user's machine is an i3 10th gen with 16GB RAM and local Kotlin compilation takes 30+ minutes. Use workflow_dispatch on the fork, keep local work to compile/test checks.
+
+- id: preferences-010
+  date: 2026-12-03
+  tags: [communication async written stutter job search privacy]
+  project: ai-job-search
+  fact: User stutters and prefers written/async communication, remote work and flexible hours; frequent live calls and social events are draining. Never disclose the stutter in CVs, cover letters or employer-facing reports; flag high-live-communication roles for his judgment rather than auto-rejecting. Interviews should use prepared written answers and extra time where possible.
+
+- id: preferences-011
+  date: 2026-12-03
+  tags: [junior positioning no leadership claims team member]
+  project: ai-job-search
+  fact: Never frame the user as a team lead or senior, and never claim consultant positioning. SBS Holding work was as one of 11 developers on a flat team with no designated lead (57 of 294 commits); he is a junior with no full-time 9-to-5 record. Earlier resume wording 'Led development' was wrong and was corrected.

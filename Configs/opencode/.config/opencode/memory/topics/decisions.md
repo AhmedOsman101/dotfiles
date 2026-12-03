@@ -129,3 +129,21 @@
   tags: [pass-gui,onboarding,store-step,revisit,store-repair,merge]
   project: pass-gui
   fact: pass-gui onboarding final tasks (#30/#31/#32): unknown-recipient replacement key uses a Gpg.listSecretKeys() Select picker; 'Run setup again' uses /onboarding?revisit=1 with reverse-redirect skip and Done-step 'Enter app'. All reviews clean. Merged locally to main (fast-forward) on user approval; original session then amended the merge to include its neutralino.config.json change, so main is now d909054 (worktree branch onboarding-final-tasks still at 5809195). NOT pushed; #21/#30/#31/#32 remain OPEN. Session moved back to original repo main checkout.
+
+- id: decisions-022
+  date: 2026-11-26
+  tags: [browser, sync, git, rust, tauri, report]
+  project: test
+  fact: User is evaluating a personal Rust/Tauri tool to sync browser profile data via Git; feasibility report written at docs/browser-profile-git-sync-feasibility.md (verdict: desktop-only snapshot/merge feasible, stock mobile and credential sync are hard blockers).
+
+- id: decisions-023
+  date: 2026-12-01
+  tags: [android,external-player,package-visibility,queries]
+  project: nuviomobile-enhanced
+  fact: NuvioMobile-Enhanced: external player detection needs explicit <queries><package> entries in androidApp/src/main/AndroidManifest.xml (Android 11+ package visibility); without them getPackageInfo() filters out installed players like NextPlayer (dev.anilbeesetti.nextplayer) and the picker shows only Android System.
+
+- id: decisions-024
+  date: 2026-12-03
+  tags: [setup cross-reference conflicts dates qaderoon degree email]
+  project: ai-job-search
+  fact: Setup 2026-12-03 resolved document conflicts: LinkedIn project dates (2022, based on repo creation dates) are wrong; CV dates (2024) are correct. Qaderoon role follows 2026-06-resume: Full-stack Developer (Volunteer), ended 04/2025, mostly frontend plus backend admin-dashboard work. Degree name is Information Communication Technology (ICT). Main email ahmad.ali.othman@outlook.com, an alias of original trollingosman101@outlook.com. shellScripts role deliberately excluded as low value.

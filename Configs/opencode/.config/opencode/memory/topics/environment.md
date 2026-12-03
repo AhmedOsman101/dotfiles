@@ -53,18 +53,6 @@
   tags: [vm, voidlinux, pass-gui, test.sh, sudo, askpass, testing]
   fact: pass-gui VM testing caveat: ~/Public/pass-gui/test.sh runs `sudo mv /usr/bin/gpg /usr/bin/gpg.hidden` first, which caches the sudo timestamp for the user. Subsequent app `sudo -A` calls are then already authenticated and zenity never prompts, so it cannot be used to verify the askpass flow. Add `sudo -k` before launching the app for a faithful test. This cached timestamp also explains apparent 'no password prompt' reports — do not misdiagnose it as an app defect.
 
-- id: environment-012
-  date: 2026-11-20
-  tags: [ai-job-search,opencode,migration,profile,setup]
-  project: ai-job-search
-  fact: Private fork at /home/othman/work/forks/ai-job-search is now OpenCode-native: .claude/ -> .opencode/ (skills, 12 commands, 3 subagents with mode:subagent + permissions frontmatter), CLAUDE.md -> PROFILE.md, new opencode.jsonc loads PROFILE.md via `instructions` and has NO permissions block (global cc-safety-net covers it). Gmail/Notion MCPs deliberately skipped. /setup was intentionally NOT run - profile files still [PLACEHOLDER] despite real CV/LinkedIn/diplomas in documents/. Upstream CI/tests are stale and intentionally ignored (user uses the tool, doesn't develop it).
-
-- id: environment-013
-  date: 2026-11-20
-  tags: [ai-job-search,egypt,cairo,profile,setup,language-gate]
-  project: ai-job-search
-  fact: User of the ai-job-search fork is based in Egypt (Cairo per CV). Profile files are still placeholders; /setup is pending. Egypt-relevant setup: declare Arabic + English in the Languages table (undeclared language = hard FAIL in 04-job-evaluation.md Language Gate), record citizenship/work-authorization and visa-sponsorship constraints in the Eligibility Gate, fill [YOUR_COUNTRY]/[YOUR_CITY]/[YOUR_JOB_BOARD] in search-queries.md for the Egyptian/Gulf market.
-
 - id: environment-014
   date: 2026-11-21
   tags: [opencode,models,credits,subagents,pnpm]
@@ -79,3 +67,43 @@
   date: 2026-11-26
   tags: [windows10-backup, sdc1, lean11, migration]
   fact: Windows 10 profile backed up from /dev/sda3 to E: (/dev/sdc1 mounted at /tmp/opencode/games) in ~/games/backup with a C:\-mirrored layout (Users\othman\...), 3.6 GB, verified 2026-11-26. Includes Desktop/Documents/Pictures/Videos/Saved Games, dotfiles, scripts, ALL .config + all home dot-configs, Downloads minus the 5.8 GB Win10 ISO, plus selected AppData configs (helix, Zed, Everything, UniGetUI, qBittorrent Local+Roaming). Excluded by user choice: Thorium profile, VS Code, OpenCode Local/Roaming, Tencent/BlueStacks, caches, NVIDIA/Python/PowerToys. Manifest at /tmp/opencode/games/backup-info.txt (outside the mirror). Windows partition mounted read-only at /tmp/opencode/win10 for inspection.
+
+- id: environment-016
+  date: 2026-11-26
+  tags: [lean11, build-complete, daily-driver, iso]
+  project: lean11-0-1-1-linux-x86_64
+  fact: Daily-driver ISO built successfully 2026-11-26 in 46m45s: /home/othman/Downloads/OSimages/lean11/Win11_26H2_daily.iso (5.96 GiB), SHA-256 e4359bcd3e6a94fd4df2dc215f2d7e4c4fc5215153f29f3e537c205cfc9aeff6. Verified: built recipe identical to approved daily-driver-recipe.json (30 options, 107 privacy IDs), job stage done, lean11 info = Windows 11 Pro build 26300.9457. Build script at repo root build-daily-driver.sh. Next: test install in VM, then physical /dev/sda after Windows-side exports.
+
+- id: environment-017
+  date: 2026-12-01
+  tags: [android-sdk,gradle,build,local]
+  project: nuviomobile-enhanced
+  fact: Local build env for NuvioMobile-Enhanced: sdk.dir=/opt/android-sdk (gitignored local.properties), platform android-37.1, NDK 28.2.13676358, build-tools 36/37 installed; GRADLE_USER_HOME=/home/othman/gradle. Cap Kotlin/Gradle JVM args at ~3g via -D flags (host has 15GB RAM).
+
+- id: environment-018
+  date: 2026-12-01
+  tags: [tests,broken-test-suite,androidHostTest]
+  project: nuviomobile-enhanced
+  fact: At fix/android-external-player-picker (Dec 2026) the test source sets do not compile: ~12 stale files across androidHostTest/commonTest (broken string escape in HomeCatalogSettingsRepositoryTest.kt, missing constructor args in SmartDownloadsTest.kt, etc.). :composeApp:testAndroidHostTest is blocked; :composeApp:compileAndroidMain succeeds.
+
+- id: environment-019
+  date: 2026-12-01
+  tags: [gradle,kotlin-daemon,memory,nuvio]
+  project: nuviomobile-enhanced
+  fact: NuvioMobile-Enhanced gradle.properties sets kotlin.daemon.jvmargs=-Xmx8192M and org.gradle.jvmargs=-Xmx12288M; on a 15GB host this pushes RAM into swap. -D overrides on the command line do not shrink an already-running/reused KotlinCompileDaemon. After builds, kill leftover KotlinCompileDaemon/GradleDaemon processes (pgrep -fa 'GradleDaemon|KotlinCompileDaemon') or pass --no-daemon plus -Dkotlin.daemon.jvmargs=-Xmx3g from a clean state.
+
+- id: environment-020
+  date: 2026-12-03
+  tags: [obsidian,source-pdfs,backup,lecture-notes,extraction]
+  project: obsidian
+  fact: Source PDFs for Obsidian vault course notes live in /home/othman/Documents/backup/College/<year>/<term>/<Course>/ (mirroring src/College/...); the vault itself has no PDFs. For slide decks, pdfx may emit '(empty)' pages for image-only slides — render those pages with pdftoppm -png and read the image before summarizing (e.g. Computer Graphics Lecture-8 pp.15-18 hid a full worked viewing-transform example).
+
+- id: environment-012
+  date: 2026-12-03
+  tags: [ai-job-search setup profile opencode fork private origin]
+  fact: Private fork at /home/othman/work/forks/ai-job-search is OpenCode-native (.claude/ -> .opencode/, CLAUDE.md -> PROFILE.md, opencode.jsonc loads PROFILE.md, no permissions block). /setup ran 2026-12-03 via Path A and profile files are now populated from documents/ plus follow-up. git origin AhmedOsman101/ai-job-search is PRIVATE and not a fork. Upstream CI/tests stale and intentionally ignored.
+
+- id: environment-013
+  date: 2026-12-03
+  tags: [ai-job-search egypt cairo profile setup languages nctu]
+  fact: User of ai-job-search fork is in Cairo, Egypt (Nasr City), third-year NCTU student (ICT major, Software Development sub-major, degree expected 06/2028). Setup completed 2026-12-03: languages declared Arabic native + English fluent; search-queries.md configured for Egyptian boards (Wuzzuf, Tanqeeb, Sprout), LinkedIn and freehire, remote-first junior web roles with flexible hours/night shift.

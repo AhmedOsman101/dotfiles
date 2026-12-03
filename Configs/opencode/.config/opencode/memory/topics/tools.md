@@ -7,5 +7,5 @@
 
 - id: tools-001
   date: 2026-11-26
-  tags: [mcp-qemu-vm, multi-vm, opencode, computer-use]
-  fact: Multi-VM computer-use MCP: ~/programs/mcp-qemu-vm-multi/server.py (copy of upstream with every tool taking a `vm` argument, default from VM_NAME env). VM registry at ~/.config/mcp-qemu-vm/vms.json (voidlinux 192.168.122.187/othman; win11 192.168.122.163/Administrator - SSH-only, GUI tools are X11-only). Resolver falls back to `virsh domifaddr`. OpenCode MCP entry 'qemu-multi' enabled, 'qemu-void' disabled; restart OpenCode to load. Unmodified original server kept at ~/programs/mcp-qemu-vm. README at ~/programs/mcp-qemu-vm-multi/README-MULTI.md.
+  tags: [mcp-qemu-vm, multi-vm, opencode, lazy-connection]
+  fact: qemu-multi MCP is loaded with 36 tools, each accepting `vm` (default 'voidlinux' via VM_NAME). Fixed startup crash when VM is off: lifespan no longer connects eagerly; activate_vm() connects lazily and returns a clean error with 'virsh -c qemu:///system start <vm>' hint. Verified: project_list works while voidlinux is shut off, ssh_execute returns the friendly error and server stays alive. Config: ~/.config/mcp-qemu-vm/vms.json (voidlinux, win11).
