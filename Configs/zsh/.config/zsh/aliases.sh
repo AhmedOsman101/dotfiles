@@ -100,11 +100,11 @@ alias dbox='distrobox'
 
 # ---- Shutdown (safely) ---- #
 alias goodnight='sync && sudo systemctl poweroff'
-alias goodnights='SUDO_ASKPASS="${SCRIPTS_DIR}/echopass" sudo -A sync && SUDO_ASKPASS="${SCRIPTS_DIR}/echopass" sudo -A systemctl poweroff'
+alias goodnights='SUDO_ASKPASS="${SCRIPTS_DIR}/bin/echopass" sudo -A sync && SUDO_ASKPASS="${SCRIPTS_DIR}/bin/echopass" sudo -A systemctl poweroff'
 
 # ---- Reboot (safely) ---- #
 alias restart='sync && sudo systemctl reboot'
-alias restarts='SUDO_ASKPASS="${SCRIPTS_DIR}/echopass" sudo -A sync && SUDO_ASKPASS="${SCRIPTS_DIR}/echopass" sudo -A systemctl reboot'
+alias restarts='SUDO_ASKPASS="${SCRIPTS_DIR}/bin/echopass" sudo -A sync && SUDO_ASKPASS="${SCRIPTS_DIR}/bin/echopass" sudo -A systemctl reboot'
 
 # ---- PNPM ---- #
 alias pnpx='pnpm dlx'
