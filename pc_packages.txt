@@ -415,8 +415,12 @@ terminus-font
 tesseract-data-eng
 testdisk
 texlive-basic
+texlive-binextra
 texlive-fontsrecommended
+texlive-formatsextra
+texlive-langarabic
 texlive-latex
+texlive-latexextra
 tgpt
 thefuck
 thorium-browser-avx2-bin

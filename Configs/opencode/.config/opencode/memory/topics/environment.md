@@ -107,3 +107,13 @@
   date: 2026-12-03
   tags: [ai-job-search egypt cairo profile setup languages nctu]
   fact: User of ai-job-search fork is in Cairo, Egypt (Nasr City), third-year NCTU student (ICT major, Software Development sub-major, degree expected 06/2028). Setup completed 2026-12-03: languages declared Arabic native + English fluent; search-queries.md configured for Egyptian boards (Wuzzuf, Tanqeeb, Sprout), LinkedIn and freehire, remote-first junior web roles with flexible hours/night shift.
+
+- id: environment-021
+  date: 2026-12-06
+  tags: [texlive lualatex moderncv fontawesome5 academicons luatexbase texmf workaround]
+  fact: On this Arch machine, cv/main_example.tex compiles with lualatex to exactly 2 pages after installing into ~/texmf (no sudo): fontawesome5.zip (~1.7MB) from CTAN, texlive-luatex package contents for luatexbase (~5.9MB download via pacman -Sp + bsdtar), and academicons.zip (~418KB). This avoids the 1.8GB texlive-fontsextra Arch package. Run mktexlsr after copying. Verified text layer is clean with literal email/phone and no (cid:) markers.
+
+- id: environment-ddg-search-protocol
+  date: 2026-12-06
+  tags: [opencode,mcp,protocol,ddg-search,duckduckgo-mcp-server]
+  fact: OpenCode v2.4.3 MCP servers default to protocol 'auto'; ddg-search (duckduckgo-mcp-server via uvx) serves only the 2026-07-28 protocol era and rejects the legacy initialize handshake, so a failed probe leaves it failed. Both opencode.json and opencode.jsonc pin ddg-search with "protocol": "2026-07-28". Supported protocol values: legacy, auto, 2026-07-28.

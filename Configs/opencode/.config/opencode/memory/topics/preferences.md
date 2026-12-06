@@ -57,3 +57,19 @@
   tags: [junior positioning no leadership claims team member]
   project: ai-job-search
   fact: Never frame the user as a team lead or senior, and never claim consultant positioning. SBS Holding work was as one of 11 developers on a flat team with no designated lead (57 of 294 commits); he is a junior with no full-time 9-to-5 record. Earlier resume wording 'Led development' was wrong and was corrected.
+
+- id: preferences-012
+  date: 2026-12-04
+  tags: [writing,american-english,spelling,style]
+  fact: Use American English spelling in all writing — no British forms (colour/neighbour/behaviour/centre/modelling). User explicitly dislikes British spelling.
+
+- id: preferences-013
+  date: 2026-12-04
+  tags: [visualizers,mermaid,notes,obsidian,teaching]
+  fact: For algorithm/process notes, prefer interactive Vue visualizers over Mermaid flowcharts when the concept needs visuals (filling algorithms, Bresenham, raster scan, clipping, projections). Simple linear 2-4 node flowcharts are fine as Mermaid.
+
+- id: preferences-014
+  date: 2026-12-06
+  tags: [cv colour neutral black headings distinct link colours moderncv]
+  project: ai-job-search
+  fact: For CVs, the user wants moderncv headings/names/bullets in neutral black (framework default blue/cyan looked bad), but hyperref linkcolor=black, filecolor=magenta and urlcolor=blue must remain distinct. Applied in cv/main_example.tex and 05-cv-templates.md; CV still compiles to exactly 2 pages.

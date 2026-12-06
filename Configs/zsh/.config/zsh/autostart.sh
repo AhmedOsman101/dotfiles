@@ -56,7 +56,7 @@ fi
 omniroute --tray --no-open --port 8082
 
 # ---- Headroom ---- #
-headroom proxy &
+# headroom proxy &
 
 # ---- OpenCode ---- #
 opencode service restart

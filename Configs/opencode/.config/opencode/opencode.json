@@ -204,6 +204,7 @@
         "duckduckgo-mcp-server[browser]",
         "duckduckgo-mcp-server"
       ],
+      "protocol": "2026-07-28",
       "enabled": true
     },
     "bun-docs": {

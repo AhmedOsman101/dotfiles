@@ -3,7 +3,7 @@ indent = { tab-width = 2, unit = "  " }
 # --- C --- #
 [[language]]
 name = "c"
-language-servers = ["clangd", "scls"]
+language-servers = ["clangd", "scls", "codebook"]
 formatter = { command = "astyle" }
 
 # --- Vim --- #
@@ -24,7 +24,7 @@ formatter = { command = "xmllint", args = ["--format", "-"] }
 # --- C++ --- #
 [[language]]
 name = "cpp"
-language-servers = ["clangd", "scls"]
+language-servers = ["clangd", "scls", "codebook"]
 formatter = { command = "astyle" }
 
 # --- Java --- #
@@ -35,19 +35,25 @@ formatter = { command = "astyle" }
 [[language]]
 name = "kotlin"
 indent = { tab-width = 2, unit = "  " }
-language-servers = ["kotlin-lsp", "kotlin-language-server"]
+language-servers = ["kotlin-lsp", "kotlin-language-server", "codebook"]
 
 # --- Bash --- #
 [[language]]
 name = "bash"
-language-servers = ["bash-language-server", "scls"]
+language-servers = ["bash-language-server", "scls", "codebook"]
 formatter = { command = "shellfmt" }
 
 # --- HTML --- #
 [[language]]
 name = "html"
 roots = [".git"]
-language-servers = ["vscode-html-language-server", "superhtml", "emmet-lsp"]
+language-servers = [
+  "vscode-html-language-server",
+  "superhtml",
+  "emmet-lsp",
+  "scls",
+  "codebook",
+]
 formatter = { command = "biome", args = [
   "check",
   "--fix",
@@ -62,6 +68,7 @@ name = "php"
 language-servers = [
   "phptools",
   "scls",
+  "codebook",
   # "intelephense",
   # { name = "phpantom", except-features = ["format"] }
 ]
@@ -84,6 +91,7 @@ language-servers = [
   ] },
   "biome-lsp-proxy",
   "scls",
+  "codebook",
 ]
 file-types = [
   "json",
@@ -140,13 +148,14 @@ language-servers = [
   ] },
   "biome-lsp-proxy",
   "scls",
+  "codebook",
 ]
 
 # --- Typescript --- #
 [[language]]
 name = "typescript"
 roots = ["deno.json", "deno.jsonc", "package.json"]
-language-servers = ["tsgo", "biome-lsp-proxy", "scls"]
+language-servers = ["tsgo", "biome-lsp-proxy", "scls", "codebook"]
 formatter = { command = "biome", args = [
   "check",
   "--fix",
@@ -159,7 +168,7 @@ formatter = { command = "biome", args = [
 [[language]]
 name = "javascript"
 roots = ["deno.json", "deno.jsonc", "package.json"]
-language-servers = ["tsgo", "biome-lsp-proxy", "scls"]
+language-servers = ["tsgo", "biome-lsp-proxy", "scls", "codebook"]
 formatter = { command = "biome", args = [
   "check",
   "--fix",
@@ -175,9 +184,10 @@ roots = ["deno.json", "deno.jsonc", "package.json"]
 language-servers = [
   "tsgo",
   "biome-lsp-proxy",
-  "scls",
   "vscode-html-language-server",
   "superhtml",
+  "scls",
+  "codebook",
 ]
 formatter = { command = "biome", args = [
   "check",
@@ -194,9 +204,10 @@ roots = ["deno.json", "deno.jsonc", "package.json"]
 language-servers = [
   "tsgo",
   "biome-lsp-proxy",
-  "scls",
   "vscode-html-language-server",
   "superhtml",
+  "scls",
+  "codebook",
 ]
 formatter = { command = "biome", args = [
   "check",
@@ -210,11 +221,7 @@ formatter = { command = "biome", args = [
 [[language]]
 name = "vue"
 roots = ["deno.json", "deno.jsonc", "package.json"]
-language-servers = [
-  "vuels",
-  "biome-lsp-proxy",
-  "scls"
-]
+language-servers = ["vuels", "biome-lsp-proxy", "scls", "codebook"]
 formatter = { command = "biome", args = [
   "check",
   "--fix",
@@ -231,7 +238,7 @@ formatter = { command = "rustfmt", args = [
   "--config-path",
   "/home/othman/.config/rustfmt.toml",
 ] }
-language-servers = ["rust-analyzer", "scls"]
+language-servers = ["rust-analyzer", "scls", "codebook"]
 persistent-diagnostic-sources = ["rustc", "clippy"]
 indent = { tab-width = 2, unit = "  " }
 
@@ -246,7 +253,7 @@ formatter = { command = "bun", args = [
   "--stdin-filepath",
   "file.md",
 ] }
-language-servers = ["markdown-oxide", "scls"]
+language-servers = ["markdown-oxide", "scls", "codebook"]
 
 # --- Svelte --- #
 [[language]]
@@ -257,6 +264,7 @@ language-servers = [
     "format",
   ] },
   "scls",
+  "codebook",
 ]
 
 # --- Env --- #
@@ -272,7 +280,7 @@ indent = { tab-width = 2, unit = "  " }
 
 [[language]]
 name = "git-commit"
-language-servers = ["scls"]
+language-servers = ["scls", "codebook"]
 
 # introduce a new language to enable completion on any doc by forcing set language with :set-language stub
 [[language]]
@@ -282,12 +290,12 @@ file-types = []
 shebangs = []
 roots = []
 auto-format = false
-language-servers = ["scls"]
+language-servers = ["scls", "codebook"]
 
 # --- Python --- #
 [[language]]
 name = "python"
-language-servers = ["basedpyright", "ruff", "scls"]
+language-servers = ["basedpyright", "ruff", "scls", "codebook"]
 indent = { tab-width = 2, unit = "  " }
 formatter = { command = "ruff", args = [
   "format",
@@ -356,14 +364,14 @@ file-types = [
   { glob = "**/kitty/**/*.conf" },
 ]
 comment-token = "#"
-language-servers = ["kitty-lsp", "scls"]
+language-servers = ["kitty-lsp", "scls", "codebook"]
 grammar = "kitty"
 indent = { tab-width = 2, unit = "  " }
 
 # --- SQL --- #
 [[language]]
 name = "sql"
-language-servers = ["syntaqlite", "scls"]
+language-servers = ["syntaqlite", "scls", "codebook"]
 formatter = { command = "syntaqlite", args = [
   "fmt",
   "--indent-width",
@@ -377,7 +385,7 @@ formatter = { command = "syntaqlite", args = [
 # --- TOML --- #
 [[language]]
 name = "toml"
-language-servers = ["taplo", "tombi", "scls"]
+language-servers = ["taplo", "tombi", "scls", "codebook"]
 formatter = { command = "taplo", args = ["fmt", "-"] }
 
 # --- Teal --- #
@@ -402,7 +410,7 @@ scope = "source.cpp"
 injection-regex = "arduino"
 grammar = "cpp"
 file-types = ["ino", "pde"]
-language-servers = ["arduino"]
+language-servers = ["arduino", "codebook"]
 comment-token = "//"
 block-comment-tokens = { start = "/*", end = "*/" }
 indent = { tab-width = 2, unit = "  " }
@@ -674,6 +682,10 @@ args = ["lsp"]
 [language-server.kitty-lsp]
 command = "kitty-lsp"
 args = ["--stdio"]
+
+[language-server.codebook]
+command = "codebook-lsp"
+args = ["serve"]
 
 [[grammar]]
 name = "kitty"
