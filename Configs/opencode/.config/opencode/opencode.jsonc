@@ -3,7 +3,16 @@
   "lsp": {
     "typescript": {
       "command": ["tsc", "--lsp", "--stdio"],
-      "extensions": [".ts", ".tsx", ".js", ".jsx", ".mjs", ".cjs", ".mts", ".cts"]
+      "extensions": [
+        ".ts",
+        ".tsx",
+        ".js",
+        ".jsx",
+        ".mjs",
+        ".cjs",
+        ".mts",
+        ".cts"
+      ]
     },
     "rust": {
       "command": ["rust-analyzer"],
@@ -158,7 +167,19 @@
   "permission": {
     "websearch": "allow",
     "webfetch": "allow",
-    "external_directory": "allow"
+    "external_directory": "allow",
+    "todowrite": "allow",
+    "bash": "allow",
+    "doom_loop": "ask",
+    "edit": "allow",
+    "glob": "allow",
+    "grep": "allow",
+    "list": "allow",
+    "lsp": "allow",
+    "question": "allow",
+    "read": "allow",
+    "skill": "allow",
+    "task": "allow"
   },
   "mcp": {
     "mgrep": {
@@ -212,21 +233,19 @@
       "url": "https://bun.com/docs/mcp",
       "enabled": false
     },
-    "servers": {
-      "browse": {
-        "type": "local",
-        "command": ["/home/othman/.local/bin/browse", "mcp"],
-        "environment": {
-          "OPENCODE_BROWSER_RUNTIME": "auto-update"
-        },
-        "cwd": "/home/othman",
-        "pool": true
-      }
+    "browse": {
+      "type": "local",
+      "command": ["/home/othman/.local/bin/browse", "mcp"],
+      "environment": {
+        "OPENCODE_BROWSER_RUNTIME": "auto-update"
+      },
+      "cwd": "/home/othman",
+      "pool": true
     },
     "headroom": {
       "type": "local",
       "command": ["/home/othman/.local/bin/headroom", "mcp", "serve"],
-      "enabled": true
+      "enabled": false
     },
     "qemu-multi": {
       "type": "local",
@@ -244,34 +263,19 @@
         "VM_IDENTITY": "/home/othman/.ssh/id_ed25519",
         "VM_LOCALE": "C.UTF-8"
       },
-      "enabled": true
+      "enabled": false
     }
   },
   "plugins": [
     "cc-safety-net@latest",
     "opencode-handoff@latest",
-    "@dietrichgebert/ponytail@latest",
-    "git+ssh://git@github.com/goldfix/opencode-headroom-plugin.git#main",
     "envsitter-guard@latest", // prevents agents/tools from reading or editing sensitive .env* files
-    "@nandoblanco/opencode-local-memory@latest"
-    // "@tarquinen/opencode-dcp@latest",
-    // "@tarquinen/opencode-smart-title@latest", // TODO: restore after PR #13 merges
-    // "@tarquinen/opencode-smart-title@git+https://github.com/AhmedOsman101/opencode-smart-title.git#run/fork-build", // replaced by local clone in plugins/opencode-smart-title/ (auto-loaded, avoids DEP0169)
+    "@nandoblanco/opencode-local-memory@latest",
+    "@tarquinen/opencode-dcp@latest"
+    // "@dietrichgebert/ponytail@latest",
+    // "git+ssh://git@github.com/goldfix/opencode-headroom-plugin.git#main",
     // "opencode-system-prompt-logger",
     // "@plannotator/opencode@latest",
-    // [
-    //   "@knikolov/opencode-plugin-simple-memory@latest",
-    //   {
-    //     "autoLoad": true,
-    //     "autoSave": true,
-    //     "autoHookTimeoutMs": 100,
-    //     "contextLimit": 10,
-    //     "contextMaxChars": 1200,
-    //     "contextMinScore": 1,
-    //     "autoSaveScope": "user"
-    //   }
-    // ],
-    // "@howaboua/opencode-planning-toolkit@latest" // planning toolkit for OpenCode
   ],
   "provider": {
     "ollama": {
@@ -331,7 +335,7 @@
       }
     },
     "omniroute": {
-      "name": "OmniRoute",
+      "name": "Omniroute",
       "npm": "@ai-sdk/openai-compatible",
       "options": {
         "baseURL": "http://127.0.0.1:8082/v1",
