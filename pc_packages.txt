@@ -72,6 +72,7 @@ chaotic-keyring
 chaotic-mirrorlist
 clang
 cmake
+codebook-lsp
 colord
 colordiff
 composer

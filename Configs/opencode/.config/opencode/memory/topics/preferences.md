@@ -73,3 +73,9 @@
   tags: [cv colour neutral black headings distinct link colours moderncv]
   project: ai-job-search
   fact: For CVs, the user wants moderncv headings/names/bullets in neutral black (framework default blue/cyan looked bad), but hyperref linkcolor=black, filecolor=magenta and urlcolor=blue must remain distinct. Applied in cv/main_example.tex and 05-cv-templates.md; CV still compiles to exactly 2 pages.
+
+- id: preferences-015
+  date: 2026-12-06
+  tags: [job board scraping rate limits pacing browse]
+  project: ai-job-search
+  fact: Never fire rapid automated query loops at job boards (Wuzzuf banned the session with Error 1015 after 9 back-to-back navigations). Use one search at a time with human pacing, or ask the user before bulk searching. If a board rate-limits, stop immediately and report it.
