@@ -161,7 +161,6 @@ gum
 gvfs
 gvfs-mtp
 gvfs-smb
-helium-browser-bin
 helix-git
 helixbinhx
 hex-bin

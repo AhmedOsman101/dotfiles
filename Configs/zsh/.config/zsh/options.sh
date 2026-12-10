@@ -14,3 +14,4 @@ setopt nohistbeep          # Don't beep when a history entry isn't found.
 setopt noflowcontrol       # Frees up ^S/^Q for other uses; they're a legacy terminal feature and often accidentally freeze your terminal.
 setopt pipefail            # Pipeline exit status reflects the first non-zero command, not just the last.
 setopt checkjobs           # Warns before exiting if you have background or stopped jobs.
+setopt transientrprompt    # Clears the right prompt after command finishes

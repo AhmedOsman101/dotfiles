@@ -147,3 +147,9 @@
   tags: [setup cross-reference conflicts dates qaderoon degree email]
   project: ai-job-search
   fact: Setup 2026-12-03 resolved document conflicts: LinkedIn project dates (2022, based on repo creation dates) are wrong; CV dates (2024) are correct. Qaderoon role follows 2026-06-resume: Full-stack Developer (Volunteer), ended 04/2025, mostly frontend plus backend admin-dashboard work. Degree name is Information Communication Technology (ICT). Main email ahmad.ali.othman@outlook.com, an alias of original trollingosman101@outlook.com. shellScripts role deliberately excluded as low value.
+
+- id: decisions-025
+  date: 2026-12-10
+  tags: [rustow,root,as-root,guardrail,ADR-0001]
+  project: rustow
+  fact: rustow v0.2.0+: running as root (EUID 0) requires --as-root as an explicit acknowledgement; without it the run aborts before dispatch even on a TTY. Non-root behavior unchanged (prompt for root-mapped steps, non-TTY hint, --as-root skips prompt). ADR 0001 amended 2026-12-10.

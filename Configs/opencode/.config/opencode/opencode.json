@@ -264,6 +264,11 @@
         "VM_LOCALE": "C.UTF-8"
       },
       "enabled": false
+    },
+    "quicktype": {
+      "type": "remote",
+      "url": "https://mcp.quicktype.io/mcp",
+      "enabled": true
     }
   },
   "plugins": [

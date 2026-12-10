@@ -79,3 +79,8 @@
   tags: [job board scraping rate limits pacing browse]
   project: ai-job-search
   fact: Never fire rapid automated query loops at job boards (Wuzzuf banned the session with Error 1015 after 9 back-to-back navigations). Use one search at a time with human pacing, or ask the user before bulk searching. If a board rate-limits, stop immediately and report it.
+
+- id: preferences-016
+  date: 2026-12-10
+  tags: [code-review, report location, docs, chat output]
+  fact: Write full code-review reports to a docs/ file (docs/code-review/YYYY-MM-DD-<slug>.md), not inline in chat; give only a short pointer and headline in chat.

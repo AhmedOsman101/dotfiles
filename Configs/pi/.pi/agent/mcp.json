@@ -24,14 +24,14 @@
       "lifecycle": "lazy"
     },
     "context7": {
-      "command": "pnpx",
+      "command": "bunx",
       "args": ["-y", "@upstash/context7-mcp"],
       "transport": "stdio",
       "lifecycle": "lazy",
       "enabled": false
     },
     "github": {
-      "command": "pnpx",
+      "command": "bunx",
       "args": ["-y", "@modelcontextprotocol/server-github"],
       "transport": "stdio",
       "lifecycle": "lazy",
@@ -46,6 +46,15 @@
       "transport": "stdio",
       "lifecycle": "lazy",
       "enabled": false
+    },
+    "browse": {
+      "command": "/home/othman/.local/bin/browse",
+      "args": [
+        "mcp"
+      ],
+      "transport": "stdio",
+      "lifecycle": "lazy",
+      "enabled": true
     }
   }
 }
