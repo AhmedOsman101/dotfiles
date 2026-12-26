@@ -343,7 +343,7 @@
       "name": "Omniroute",
       "npm": "@ai-sdk/openai-compatible",
       "options": {
-        "baseURL": "http://127.0.0.1:8082/v1",
+        "baseURL": "http://localhost:20128/v1",
         "apiKey": "{env:OMNIROUTE_API_KEY}"
       },
       "models": {
@@ -411,6 +411,20 @@
           "limit": {
             "context": 1000000,
             "output": 65536
+          },
+          "reasoning": true,
+          "tool_call": true,
+          "temperature": true,
+          "modalities": {
+            "input": ["text"],
+            "output": ["text"]
+          }
+        },
+        "nvidia/moonshotai/kimi-k3.1-pro": {
+          "name": "nvidia/moonshotai/kimi-k3.1-pro",
+          "limit": {
+            "context": 1000000,
+            "output": 16384
           },
           "reasoning": true,
           "tool_call": true,

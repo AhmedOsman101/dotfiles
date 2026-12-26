@@ -27,10 +27,10 @@ Do not propose one for every finding. `what` plus `fix` from the finding object 
 ~~~markdown
 # Proposed fix for F2 — no retry on 429 in `sendWithRetry`
 
-**Addresses:** F2 · Important · [spec]
-**Location:** `src/api/retry.ts:L23`
-**Risk:** low — additive, one call site
-**Touches:** `src/api/retry.ts` only
+- **Addresses:** F2 · Important · [spec]
+- **Location:** `src/api/retry.ts:L23`
+- **Risk:** low — additive, one call site
+- **Touches:** `src/api/retry.ts` only
 
 ## The change
 

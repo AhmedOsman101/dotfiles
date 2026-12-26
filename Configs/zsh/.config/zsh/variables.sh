@@ -10,20 +10,18 @@
 
 # --- Auto Notify --- #
 export AUTO_NOTIFY_IGNORE=(
-  "vim" "nvim" "micro" "hx"
-  "helix" "nano" "less" "more"
-  "man" "bat" "tig" "watch"
-  "git commit" "top" "htop" "btop"
-  "yazi" "yy" "dotfiles" "dm"
-  "watchexec" "biome-watch" "lzg" "lazygit"
-  "ssh" "fzf" "deno" "posting"
-  "scrcpy" "wavemon" "mkscript" "toipe"
-  "flameshot" "frogmouth" "vi" "ncdu"
-  "nu" "pnpm dev" "npm dev" "editwhich"
-  "n" "tempedit" "bun run" "bunx"
-  "sudoedit" "distrobox" "db" "repeat-it"
-  "composer" "mask view" "uv run" "fish"
-  "opencode" "gemini" "claude" "tmux"
+  "vim" "nvim" "micro" "hx" "helix" "nano"
+  "less" "more" "man" "bat" "watch" "git
+  commit" "top" "htop" "btop" "yazi" "yy"
+  "dotfiles" "dm" "watchexec" "biome-watch"
+  "lzg" "lazygit" "ssh" "fzf" "deno"
+  "posting" "scrcpy" "wavemon" "mkscript"
+  "toipe" "flameshot" "frogmouth" "vi" "ncdu"
+  "nu" "pnpm dev" "npm dev" "editwhich" "n"
+  "tempedit" "bun run" "bunx" "sudoedit"
+  "distrobox" "db" "repeat-it" "composer"
+  "mask view" "uv run" "fish" "opencode"
+  "gemini" "claude" "tmux"
 )
 export AUTO_NOTIFY_THRESHOLD=30
 export AUTO_NOTIFY_ENABLE_TRANSIENT=1
@@ -37,7 +35,7 @@ export ANDROID_SDK_ROOT="/opt/android-sdk"
 export ANDROID_HOME="${ANDROID_SDK_ROOT}"
 
 # --- Anthropic --- #
-export ANTHROPIC_BASE_URL="http://localhost:8082"
+export ANTHROPIC_BASE_URL="http://localhost:20128"
 export ANTHROPIC_DEFAULT_FABLE_MODEL="auto/coding:free"
 export ANTHROPIC_DEFAULT_OPUS_MODEL="auto/best-free"
 export ANTHROPIC_DEFAULT_SONNET_MODEL="kc/qwen/qwen3.8-27b:free"
@@ -278,10 +276,6 @@ export COLORTERM="truecolor"
 # --- Texfm --- #
 export TEXMFVAR="${XDG_CACHE_HOME}/texlive/texmf-var"
 
-# --- TGPT --- #
-# export AI_PROVIDER="isou"          # Default chat provider
-# export IMG_PROVIDER="pollinations" # Default image provider
-
 # --- tmux --- #
 export TMUX_PLUGIN_MANAGER_PATH="${XDG_DATA_HOME}/tmux/plugins"
 
@@ -308,7 +302,7 @@ export YSU_MESSAGE_POSITION="after"
 # --- PATH --- #
 PATH="${PATH}:${PNPM_HOME}"                             # PNPM Home directory
 PATH="${PATH}:${PNPM_HOME}/bin"                         # PNPM binaries directory
-PATH="${PATH}:${HOME}/.spicetify"                       # Spicetify for spotify mods
+PATH="${PATH}:${HOME}/.spicetify"                       # Spicetify for Spotify mods
 PATH="${PATH}:${DENO_INSTALL}/bin"                      # Deno runtime
 PATH="${PATH}:${BUN_INSTALL}/bin"                       # Bun js runtime
 PATH="${PATH}:${XDG_CONFIG_HOME}/composer/vendor/bin"   # Composer packages

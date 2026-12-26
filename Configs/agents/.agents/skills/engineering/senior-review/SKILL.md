@@ -39,7 +39,7 @@ Run a test suite or a build without approval and you have broken the one rule th
 
 ### Own the loop
 
-You do **not** dispatch subagents. Do the whole review yourself, in as many passes as you need. A reviewer you spawn duplicates a seat at full cost, and its verdict counts for nothing.
+You do not dispatch subagents unless asked for. Do as many passes as you need. A reviewer you spawn duplicates a seat at full cost, and its verdict counts for nothing.
 
 ## Workflow
 

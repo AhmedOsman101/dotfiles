@@ -117,3 +117,14 @@
   date: 2026-12-06
   tags: [opencode,mcp,protocol,ddg-search,duckduckgo-mcp-server]
   fact: OpenCode v2.4.3 MCP servers default to protocol 'auto'; ddg-search (duckduckgo-mcp-server via uvx) serves only the 2026-07-28 protocol era and rejects the legacy initialize handshake, so a failed probe leaves it failed. Both opencode.json and opencode.jsonc pin ddg-search with "protocol": "2026-07-28". Supported protocol values: legacy, auto, 2026-07-28.
+
+- id: environment-022
+  date: 2026-12-13
+  tags: [obsidian, C course, lectures, source pdfs]
+  project: obsidian
+  fact: Obsidian vault C course (yearThree/firstTerm/C): backup PDF numbering is authoritative and drifted from the vault. Lecture-5.pdf = 'Lec. 5 Files', Lecture-6.pdf = 'Lec. 6 Preprocessors', Lecture-7 = Threading, Lecture-8 = Enum/Error Handling/Bitwise. The vault Lecture-5.md originally held preprocessor content (from Lecture-6); it was rewritten as Files and the preprocessor note moved to Lecture-6.md. Always re-check the PDF title page against the note before summarizing.
+
+- id: environment-023
+  date: 2026-12-13
+  tags: [college, C course, task solutions, code location]
+  fact: The user's own C task solutions live at ~/work/college/adv-C/task-1.c, task-2.c, task-3.c (plus task-3.txt sample input and an assignment-2/ folder). Use them as the solution source when filling the Obsidian Task notes.

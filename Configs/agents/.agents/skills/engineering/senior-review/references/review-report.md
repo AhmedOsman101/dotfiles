@@ -69,12 +69,12 @@ Omit a section rather than filling it with "none". An absent "Declined to judge"
 ~~~markdown
 # Code Review: <scope name>
 
-**Date:** YYYY-MM-DD
-**Reviewer:** SeniorReviewer
-**Scope:** <fixed point or tree, and what was covered>
-**Commits:** <count and range, if a git range>
-**Spec:** <path, or "none available">
-**Standards:** <paths consulted>
+- **Date:** <date +"%Y-%m-%d@%I:%M%p">
+- **Reviewer:** SeniorReviewer
+- **Scope:** <fixed point or tree, and what was covered>
+- **Commits:** <count and range, if a git range>
+- **Spec:** <path, or "none available">
+- **Standards:** <paths consulted>
 
 ## Consent
 

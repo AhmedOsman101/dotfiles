@@ -84,3 +84,24 @@
   date: 2026-12-10
   tags: [code-review, report location, docs, chat output]
   fact: Write full code-review reports to a docs/ file (docs/code-review/YYYY-MM-DD-<slug>.md), not inline in chat; give only a short pointer and headline in chat.
+
+- id: preferences-017
+  date: 2026-12-10
+  tags: [node,npm,npx,pnpm,bun,javascript,package-manager]
+  fact: User rule: never run node/npm/npx in this environment; use pnpm or bun for JavaScript instead.
+
+- id: preferences-018
+  date: 2026-12-11
+  tags: [code-review,independent-report,prior-reviews,pass-gui]
+  project: pass-gui
+  fact: For pass-gui full codebase reviews, write an independent report BEFORE reading any existing docs/code-review/* files; afterwards diff prior reviews and add only claims re-verified against source. User has four prior reviews and expects this ordering.
+
+- id: preferences-019
+  date: 2026-12-13
+  tags: [summaries, readtime, study notes]
+  fact: For C course material, the user accepts longer summaries: C is understanding-heavy, so exceeding the source readtime is okay (stated 2026-12-13). Do not cut testable detail just to satisfy readtime.
+
+- id: preferences-020
+  date: 2026-12-17
+  tags: [grilling,questions,batches,planning]
+  fact: User allows batched clarifying questions when needed (a single question is also fine) and wants planning before implementation.

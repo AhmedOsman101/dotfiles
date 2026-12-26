@@ -153,3 +153,21 @@
   tags: [rustow,root,as-root,guardrail,ADR-0001]
   project: rustow
   fact: rustow v0.2.0+: running as root (EUID 0) requires --as-root as an explicit acknowledgement; without it the run aborts before dispatch even on a TTY. Non-root behavior unchanged (prompt for root-mapped steps, non-TTY hint, --as-root skips prompt). ADR 0001 amended 2026-12-10.
+
+- id: decisions-026
+  date: 2026-12-11
+  tags: [pass-gui,entries,move,copy,no-clobber,F1,code-review]
+  project: pass-gui
+  fact: pass-gui F1 (2026-12-11 review): Entries.move/copy share assertDestinationAbsent() in client/src/services/entries.ts probing both <new>.gpg and bare <new> on disk before Pass.exec, returning EntriesWriteError kind 'exists'; RenameEntryDialog and MoveOrDuplicateDialog fast-fail via buildIndex(tree).byPath. Fix is in working tree uncommitted pending human review (mask format + typecheck pass; no tests exist and user forbade creating them).
+
+- id: decisions-027
+  date: 2026-12-11
+  tags: [pass-gui,F2,pasteEntry,vm-verification,qemu]
+  project: pass-gui
+  fact: pass-gui F2 fixed 2026-12-12 (uncommitted at time of storing): pasteEntry builds store-relative dest by pure string join with segment validation; Fs.join doc warns absolute-bases-only. VM-verified end-to-end: pre-fix binary pasted into <store>/tmp/pass-gui-local/Folder/myentry.gpg, rebuilt binary (mask build --dev) pasted correctly to Folder/myentry.gpg. Key VM facts: Void VM zsh is default shell now (run ssh commands directly, no bash -c); launch app via ~/Public->/mnt/vmshare wrapper pattern with setsid + DISPLAY=:0 or ssh hangs; weakly_canonical absolutizes relative joins only when first segment exists under app CWD; work/forks/neutralino/cpp is a clone, fs.cpp byte-identical to vendored docs/external-resources copy.
+
+- id: decisions-028
+  date: 2026-12-17
+  tags: [java-gui,SmartPaint,JavaFX,assignment2]
+  project: java-gui
+  fact: SmartPaint (Assignment II) source of truth is the official PDF at ~/Documents/Semester-1/Java Programming II/Assignments/Assignment 2/; Lecture 1's Swing/JDesktopPane spec is explicitly not valid, JavaFX Canvas + GraphicsContext is mandated.

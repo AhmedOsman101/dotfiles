@@ -17,12 +17,12 @@ Do not write one per finding. A review report with a bug report inside it for ev
 ~~~markdown
 # <Verb-first title: "Session lookup throws on unknown email">
 
-**Severity:** Critical
-**Confidence:** Confirmed
-**Axis:** correctness
-**Labels:** `bug`, `critical`, `confirmed`, `correctness`
-**Found in:** <commit sha / branch / version>
-**Location:** `src/auth/session.ts:L42` in `getUserByEmail`
+- **Severity:** Critical
+- **Confidence:** Confirmed
+- **Axis:** correctness
+- **Labels:** `bug`, `critical`, `confirmed`, `correctness`
+- **Found in:** <commit sha / branch / version>
+- **Location:** `src/auth/session.ts:L42` in `getUserByEmail`
 
 ## What happens
 

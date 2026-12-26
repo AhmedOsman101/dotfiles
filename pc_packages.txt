@@ -289,6 +289,7 @@ obsidian
 ocrmypdf
 okular
 ollama
+omniroute-bin
 onlyoffice-bin
 onnx
 openblas
@@ -378,6 +379,7 @@ rmtrash
 rofi
 rofi-emoji
 rofimoji
+rscode-bin
 ruff
 runc
 samba
@@ -411,6 +413,7 @@ t3code-bin
 tableplus
 taplo-cli
 tcpdump
+telegram-desktop-bin
 terminus-font
 tesseract-data-eng
 testdisk
@@ -500,6 +503,7 @@ xorg-xhost
 xorg-xinit
 xorg-xinput
 xorg-xkill
+xorg-xwininfo
 xsel
 xterm
 yad
