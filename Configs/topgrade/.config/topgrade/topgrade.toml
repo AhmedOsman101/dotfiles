@@ -294,7 +294,7 @@ show_distribution_summary = true
 
 # Commands to run before anything
 [pre_commands]
-"Timeshift snapshot" = 'sudo timeshift --create --comments "Topgrade backup $(now)"'
+"Snapper snapshot" = 'sudo snapper -c root create -d "Topgrade backup $(now)"'
 
 
 # Commands to run after anything
