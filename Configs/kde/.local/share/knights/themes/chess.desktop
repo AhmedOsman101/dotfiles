@@ -1,0 +1,12 @@
+[KGameTheme]
+Name=Chess
+Description=Based on chess.com chessboard colors and Plain theme
+VersionFormat=1
+Author=Alebe
+AuthorEmail=none
+Type=SVG
+FileName=chess.svgz
+Preview=chess.png
+
+
+

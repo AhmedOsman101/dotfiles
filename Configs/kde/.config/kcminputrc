@@ -1,0 +1,8 @@
+[Keyboard]
+NumLock=0
+
+[Libinput][1578][16641][MOSART Semi. 2.4G Keyboard Mouse]
+PointerAccelerationProfile=1
+
+[Mouse]
+X11LibInputXAccelProfileFlat=true

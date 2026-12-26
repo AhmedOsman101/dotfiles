@@ -1,0 +1,27 @@
+[DetailsMode]
+PreviewSize=80
+
+[ExtractDialog]
+1440x900 screen: Height=540
+1440x900 screen: Width=960
+DirHistory[$e]=/mnt/usb/,$HOME/work/college/web-dev-2/,$HOME/work/college/web-dev-2/ass-2/,$HOME/Videos/
+
+[General]
+AlwaysShowTabBar=true
+OpenExternallyCalledFolderInNewTab=true
+ShowFullPathInTitlebar=true
+Version=202
+ViewPropsTimestamp=2025,10,1,22,8,13.525
+
+[KFileDialog Settings]
+Places Icons Auto-resize=false
+Places Icons Static Size=22
+
+[MainWindow]
+MenuBar=Disabled
+
+[PreviewSettings]
+Plugins=fontthumbnail,appimagethumbnail,audiothumbnail,comicbookthumbnail,cursorthumbnail,directorythumbnail,djvuthumbnail,ebookthumbnail,exrthumbnail,imagethumbnail,jpegthumbnail,kraorathumbnail,opendocumentthumbnail,svgthumbnail,windowsexethumbnail,windowsimagethumbnail,ffmpegthumbnailer,glycin-heif,glycin-image-rs,glycin-jxl,glycin-svg,evince,gsf-office
+
+[UiSettings]
+ColorScheme=SweetAmbarBlue

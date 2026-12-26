@@ -1,0 +1,16 @@
+[1]
+Description=qmmp
+skippager=true
+skippagerrule=3
+skipswitcher=true
+skipswitcherrule=3
+type=5
+typerule=2
+types=288
+wmclass=Qmmp
+wmclasscomplete=true
+wmclassmatch=2
+
+[General]
+count=1
+rules=1

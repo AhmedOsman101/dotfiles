@@ -1,0 +1,147 @@
+<!DOCTYPE Menu PUBLIC '-//freedesktop//DTD Menu 1.0//EN' 'http://www.freedesktop.org/standards/menu-spec/menu-1.0.dtd'>
+<Menu>
+ <Menu>
+  <Name>Development</Name>
+  <Layout>
+   <Merge type="menus"/>
+   <Menuname>Translation</Menuname>
+   <Menuname>Web Development</Menuname>
+   <Merge type="files"/>
+   <Filename>org.gnome.Boxes.desktop</Filename>
+   <Filename>bruno.desktop</Filename>
+   <Filename>cmake-gui.desktop</Filename>
+   <Filename>yad-icon-browser.desktop</Filename>
+   <Filename>org.kde.kate.desktop</Filename>
+   <Filename>lmstudio.desktop</Filename>
+   <Filename>org.gnome.Meld.desktop</Filename>
+   <Filename>assistant.desktop</Filename>
+   <Filename>qdbusviewer.desktop</Filename>
+   <Filename>linguist.desktop</Filename>
+   <Filename>designer.desktop</Filename>
+   <Filename>quickgui.desktop</Filename>
+   <Filename>migrator.desktop</Filename>
+   <Filename>tableplus.desktop</Filename>
+   <Filename>code.desktop</Filename>
+  </Layout>
+  <Exclude>
+   <Filename>void.desktop</Filename>
+   <Filename>windsurf.desktop</Filename>
+  </Exclude>
+ </Menu>
+ <Menu>
+  <Name>.hidden</Name>
+  <Include>
+   <Filename>void.desktop</Filename>
+   <Filename>windsurf.desktop</Filename>
+   <Filename>FPS Chess.desktop</Filename>
+   <Filename>NIGHT-RUNNERS PROLOGUE.desktop</Filename>
+   <Filename>No More Room in Hell.desktop</Filename>
+   <Filename>Perfect Vermin.desktop</Filename>
+   <Filename>org.manjaro.pamac.manager.desktop</Filename>
+   <Filename>winrar--WinRAR--1763392341.049373.desktop</Filename>
+   <Filename>whatsapp.desktop</Filename>
+   <Filename>rofi-theme-selector.desktop</Filename>
+   <Filename>rofi.desktop</Filename>
+   <Filename>AudioRelay.desktop</Filename>
+  </Include>
+ </Menu>
+ <Menu>
+  <Name>Games</Name>
+  <Layout>
+   <Merge type="menus"/>
+   <Menuname>Arcade</Menuname>
+   <Menuname>Board</Menuname>
+   <Menuname>Card</Menuname>
+   <Menuname>Kidsgames</Menuname>
+   <Menuname>Logic</Menuname>
+   <Menuname>TacticStrategy</Menuname>
+   <Merge type="files"/>
+   <Filename>tlauncher.desktop</Filename>
+  </Layout>
+  <Exclude>
+   <Filename>FPS Chess.desktop</Filename>
+   <Filename>NIGHT-RUNNERS PROLOGUE.desktop</Filename>
+   <Filename>No More Room in Hell.desktop</Filename>
+   <Filename>Perfect Vermin.desktop</Filename>
+  </Exclude>
+ </Menu>
+ <Menu>
+  <Name>System</Name>
+  <Layout>
+   <Merge type="menus"/>
+   <Menuname>ScreenSavers</Menuname>
+   <Menuname>Terminal</Menuname>
+   <Merge type="files"/>
+   <Filename>nm-connection-editor.desktop</Filename>
+   <Filename>Alacritty.desktop</Filename>
+   <Filename>avahi-discover.desktop</Filename>
+   <Filename>org.gnome.Boxes.desktop</Filename>
+   <Filename>btop.desktop</Filename>
+   <Filename>org.kde.drkonqi.coredump.gui.desktop</Filename>
+   <Filename>org.kde.discover.desktop</Filename>
+   <Filename>org.kde.dolphin.desktop</Filename>
+   <Filename>gparted.desktop</Filename>
+   <Filename>lstopo.desktop</Filename>
+   <Filename>htop.desktop</Filename>
+   <Filename>org.freedesktop.IBus.Setup.desktop</Filename>
+   <Filename>org.kde.kinfocenter.desktop</Filename>
+   <Filename>org.kde.isoimagewriter.desktop</Filename>
+   <Filename>org.kde.partitionmanager.desktop</Filename>
+   <Filename>kitty.desktop</Filename>
+   <Filename>kvantummanager.desktop</Filename>
+   <Filename>cups.desktop</Filename>
+   <Filename>org.kde.kmenuedit.desktop</Filename>
+   <Filename>nvidia-settings.desktop</Filename>
+   <Filename>nvtop.desktop</Filename>
+   <Filename>jconsole-java17-openjdk.desktop</Filename>
+   <Filename>jshell-java17-openjdk.desktop</Filename>
+   <Filename>jconsole-java21-openjdk.desktop</Filename>
+   <Filename>jshell-java21-openjdk.desktop</Filename>
+   <Filename>virtualbox.desktop</Filename>
+   <Filename>qt5ct.desktop</Filename>
+   <Filename>qt6ct.desktop</Filename>
+   <Filename>quickgui.desktop</Filename>
+   <Filename>stacer.desktop</Filename>
+   <Filename>org.kde.plasma-systemmonitor.desktop</Filename>
+   <Filename>systemsettings.desktop</Filename>
+   <Filename>timeshift-gtk.desktop</Filename>
+   <Filename>uxterm.desktop</Filename>
+   <Filename>virt-manager.desktop</Filename>
+   <Filename>org.pulseaudio.pavucontrol.desktop</Filename>
+   <Filename>xterm.desktop</Filename>
+   <Filename>yad-settings.desktop</Filename>
+   <Filename>yazi.desktop</Filename>
+   <Separator/>
+   <Menuname>More</Menuname>
+  </Layout>
+  <Exclude>
+   <Filename>org.manjaro.pamac.manager.desktop</Filename>
+  </Exclude>
+ </Menu>
+ <Layout>
+  <Merge type="menus"/>
+  <Menuname>Development</Menuname>
+  <Menuname>Education</Menuname>
+  <Menuname>Games</Menuname>
+  <Menuname>Graphics</Menuname>
+  <Menuname>Help</Menuname>
+  <Menuname>Internet</Menuname>
+  <Menuname>Multimedia</Menuname>
+  <Menuname>Office</Menuname>
+  <Menuname>Science</Menuname>
+  <Menuname>System</Menuname>
+  <Menuname>chrome-apps</Menuname>
+  <Menuname>Utilities</Menuname>
+ </Layout>
+ <Menu>
+  <Name>Applications</Name>
+  <Exclude>
+   <Filename>winrar--WinRAR--1763392341.049373.desktop</Filename>
+   <Filename>whatsapp.desktop</Filename>
+   <Filename>rofi-theme-selector.desktop</Filename>
+   <Filename>rofi.desktop</Filename>
+   <Filename>AudioRelay.desktop</Filename>
+  </Exclude>
+  <Deleted/>
+ </Menu>
+</Menu>

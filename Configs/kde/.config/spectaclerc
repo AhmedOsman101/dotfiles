@@ -1,0 +1,16 @@
+[General]
+clipboardGroup=PostScreenshotCopyImage
+launchAction=TakeFullscreenScreenshot
+
+[GuiConfig]
+includePointer=true
+
+[ImageSave]
+imageFilenameTemplate=Screenshot_<yyyy>-<MM>-<dd>@<hh>-<mm>-<ss><Ap>
+lastImageSaveLocation=file:///home/othman/Pictures/Screenshots/Screenshot_20251102_193949.png
+translatedScreenshotsFolder=Screenshots
+
+[VideoSave]
+preferredVideoFormat=0
+translatedScreencastsFolder=Screencasts
+videoFilenameTemplate=Screencast_<yyyy>-<MM>-<dd>@<hh>-<mm>-<ss><Ap>

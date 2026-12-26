@@ -1,0 +1,26 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Email": "ahmad.ali.othman@outlook.com",
+        "Name": "Ahmad Othman"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A lightweight and compact plasmoid for system monitoring.",
+    "EnabledByDefault": true,
+    "FormFactors": ["tablet", "handset", "desktop"],
+    "Icon": "utilities-system-monitor",
+    "Id": "com.othman.syspeek",
+    "Name": "SysPeek",
+    "Version": "1.0.0",
+    "Website": "https://github.com/AhmedOsman101/SysPeek"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0",
+  "X-Plasma-Provides": [
+    "org.kde.plasma.cpu",
+    "org.kde.plasma.ram",
+    "org.kde.plasma.temp"
+  ]
+}

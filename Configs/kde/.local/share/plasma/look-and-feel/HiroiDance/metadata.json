@@ -1,0 +1,20 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "totallynotraizal@gmail.com",
+                "Name": ""
+            }
+        ],
+        "Category": "",
+        "Description": "Hiroi Kikuri for Plasma6",
+        "Id": "HiroiDance",
+        "License": "GPLv3",
+        "Name": "HiroiDance",
+        "Website": ""
+    },
+    "Keywords": "Desktop;Workspace;Appearance;Look and Feel;Logout;Lock;Suspend;Shutdown;Hibernate;",
+    "X-Plasma-APIVersion": "2"
+}
+

@@ -1,0 +1,23 @@
+[General]
+loginMode=emptySession
+
+[LegacySession: saved at previous logout]
+count=0
+
+[Session: saved at previous logout]
+clientId1=10133e295dd000177133861000000012520006
+clientId2=10133e295dd000177133861000000012520008
+clientId3=10133e295dd000177135582300000012370010
+count=3
+program1=/usr/lib/DiscoverNotifier
+program2=/usr/bin/copyq
+program3=/usr/bin/copyq
+restartCommand1=/usr/lib/DiscoverNotifier,-session,10133e295dd000177133861000000012520006_1771373736_491845
+restartCommand2=/usr/bin/copyq,-session,10133e295dd000177133861000000012520008_1771373736_492060
+restartCommand3=/usr/bin/copyq,-session,10133e295dd000177135582300000012370010_1771373736_491814
+restartStyleHint1=0
+restartStyleHint2=0
+restartStyleHint3=0
+userId1=othman
+userId2=othman
+userId3=othman

@@ -1,0 +1,14 @@
+[KGameTheme]
+Name=Medievo
+Name[x-test]=xxMedievoxx
+Description=Medievo style background with a wooden chess board.
+Description[x-test]=xxMedievo style background with a wooden chess board.xx
+VersionFormat=1
+Author=Gonçalves Pereira
+AuthorEmail=
+Type=SVG
+FileName=Medievo.svgz
+Preview=Medievo.png
+
+
+

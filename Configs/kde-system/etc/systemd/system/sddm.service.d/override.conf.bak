@@ -1,0 +1,6 @@
+[Unit]
+After=systemd-user-sessions.service plymouth-quit-wait.service
+After=card1
+
+[Service]
+ExecStartPre=/bin/sleep 1

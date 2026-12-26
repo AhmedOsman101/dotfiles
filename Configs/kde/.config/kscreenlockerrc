@@ -1,0 +1,7 @@
+[Daemon]
+Autolock=false
+Timeout=0
+
+[Greeter][Wallpaper][org.kde.image][General]
+Image=file:///home/othman/Pictures/wallpapers/2024-08-29-16-40-08-sunset.jpg
+PreviewImage=file:///home/othman/Pictures/wallpapers/2024-08-29-16-40-08-sunset.jpg

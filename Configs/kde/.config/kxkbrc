@@ -1,0 +1,7 @@
+[Layout]
+DisplayNames=,
+LayoutList=us,eg
+Options=terminate:ctrl_alt_bksp
+ResetOldOptions=true
+Use=true
+VariantList=,

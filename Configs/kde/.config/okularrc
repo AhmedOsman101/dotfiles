@@ -1,0 +1,28 @@
+[Desktop Entry]
+FullScreen=false
+
+[General]
+LockSidebar=true
+ShowSidebar=false
+
+[Recent Files]
+File1[$e]=$HOME/Documents/backup/College/yearTwo/Linux/Lectures/WEEK 1-Introduction to Linux.pdf
+File10[$e]=$HOME/dotfiles/.git/logs/refs/heads/main
+File2[$e]=$HOME/Documents/backup/College/yearTwo/Linux/Lectures/WEEK3-Linux users.pdf
+File3[$e]=$HOME/Documents/backup/College/yearTwo/introToDB/Lectures/Lecture-3.pdf
+File4[$e]=/mnt/main/localsend/IMG_20251118_125530.jpg
+File5[$e]=/mnt/main/localsend/IMG_20251118_130057.jpg
+File6[$e]=$HOME/Pictures/Screenshots/linux-distro-family-chart-with-distros-based-derivatives-i-v0-0h0jbzn8ca2d1.webp
+File7[$e]=/storage/localsend/Ahmed_Haitham_Military_Research_20_Pages_260502_151635.pdf
+File8[$e]=$HOME/Documents/backup/College/yearTwo/secondTerm/java/full-book/Chapter-1.md
+File9[$e]=$HOME/dotfiles/.git/logs/refs/stash
+Name1[$e]=WEEK 1-Introduction to Linux.pdf
+Name10[$e]=main
+Name2[$e]=WEEK3-Linux users.pdf
+Name3[$e]=Lecture-3.pdf
+Name4[$e]=IMG_20251118_125530.jpg
+Name5[$e]=IMG_20251118_130057.jpg
+Name6[$e]=linux-distro-family-chart-with-distros-based-derivatives-i-v0-0h0jbzn8ca2d1.webp
+Name7[$e]=Ahmed_Haitham_Military_Research_20_Pages_260502_151635.pdf
+Name8[$e]=Chapter-1.md
+Name9[$e]=stash

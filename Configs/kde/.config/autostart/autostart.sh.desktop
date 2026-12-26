@@ -1,0 +1,6 @@
+[Desktop Entry]
+Exec=/home/othman/.config/zsh/autostart.sh
+Icon=application-x-shellscript
+Name=autostart.sh
+Type=Application
+X-KDE-AutostartScript=true
