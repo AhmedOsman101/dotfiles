@@ -138,3 +138,8 @@
   date: 2026-12-26
   tags: [kde,dotfiles,rustow,git,github,backup,push,ssh]
   fact: KDE backup finalized in rustow package Configs/kde (commit d698e720, pushed to GitHub main via SSH git@github.com:AhmedOsman101/dotfiles.git after HTTPS push timed out HTTP 408). Configs/kde now contains only sane config/theme/assets; runtime dirs (klipper, kactivitymanagerd, okular, KDE, ktouch, kate, kwrite, ark, knewstuff3, kscreen, kded6, krunnerstaterc, libkunitconversion, kpeoplevcard, stalefiles, .local/state, .config/session) were moved back to real $HOME, and kde package is linked per-file via rustow fold_ignore=["kde"] (5353 links). 9/10 Configs/kde-system root mappings are symlinked; only /etc/systemd/system/display-manager.service remains pending sudo/rustow link. gnupg gpg.conf already has explicit keyserver hkps://keyserver.ubuntu.com:443. Local unreachable history incl. rejected secret commit 25ccabd2 pruned.
+
+- id: environment-027
+  date: 2026-12-26
+  tags: [arch,nvidia,gtx660,xorg,sddm,ignorepkg,nvidia-470xx]
+  fact: Host has GTX 660 (Kepler GK106) on nvidia-470xx (EOL; incompatible with xorg-server 26.1+ ABI 28). Fixed 2026-12-26 by downgrading and pinning xorg-server/xorg-server-common (21.1.25-1), xf86-input-libinput (1.5.0-1), and xf86-video-dummy (0.4.1-3) in /etc/pacman.conf IgnorePkg; nettle3 is installed alongside nettle 4.
