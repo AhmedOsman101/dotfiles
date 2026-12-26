@@ -128,3 +128,13 @@
   date: 2026-12-13
   tags: [college, C course, task solutions, code location]
   fact: The user's own C task solutions live at ~/work/college/adv-C/task-1.c, task-2.c, task-3.c (plus task-3.txt sample input and an assignment-2/ folder). Use them as the solution source when filling the Obsidian Task notes.
+
+- id: environment-024
+  date: 2026-12-26
+  tags: [arch,desktop,xfce,kde,migration,plasma,nvidia]
+  fact: User's Arch desktop runs Plasma 6.7.5 on X11 with SDDM (archcraft theme), NVIDIA GTX 660 using nvidia-470xx-dkms, 1440x900 HDMI monitor, PipeWire, NetworkManager; custom theme stack adw-gtk3-dark/Catppuccin-Mocha-Lavender-Dark, YAMIS icons, Bibata-Modern-Ice cursor, Kvantum NoMansSkyJux, sxhkd/copyq/ulauncher/kitty/dolphin/flameshot; planning migration from KDE to XFCE (X11).
+
+- id: environment-025
+  date: 2026-12-26
+  tags: [rustow,kde,backup,arch,xfce,dotfiles]
+  fact: KDE backup done via rustow (2026-12-26): Configs/kde linked (KDE configs/data/state + YAMIS + .local/src/Mystical-Blue-Theme, SysPeek, nomansky); Configs/kde-system is root-mapped in rustow config (link with `rustow link --as-root --force kde-system`, verify with `rustow -n link kde-system`). Dotfiles repo has public GitHub remote, uncommitted new/untracked files including sensitive KDE Connect/KWallet/krdp files; XFCE not installed yet.

@@ -56,3 +56,25 @@ on_conflict = "prompt"
 
 [package.snapper.root]
 "configs/root" = "/etc/snapper/configs/root"
+
+# Root-mapped KDE/SDDM/PAM system files backed up from /etc.
+# `includes = ["!**"]` hides the package's ordinary $HOME-scan entries so only
+# the explicit root mappings below are planned (no stray ~/etc links).
+# rustow elevates only these mapped steps; verify with:
+#   rustow --dry-run link kde-system
+# Apply with:
+#   rustow link --as-root --force kde-system
+[package.kde-system]
+includes = ["!**"]
+
+[package.kde-system.root]
+"etc/sddm.conf" = "/etc/sddm.conf"
+"etc/sddm.conf.d/kde_settings.conf" = "/etc/sddm.conf.d/kde_settings.conf"
+"etc/sddm.conf.d/kde_settings.conf.bak" = "/etc/sddm.conf.d/kde_settings.conf.bak"
+"etc/sddm.conf.d/theme.conf" = "/etc/sddm.conf.d/theme.conf"
+"etc/systemd/system/sddm.service.d/override.conf" = "/etc/systemd/system/sddm.service.d/override.conf"
+"etc/systemd/system/sddm.service.d/override.conf.bak" = "/etc/systemd/system/sddm.service.d/override.conf.bak"
+"etc/pam.d/sddm" = "/etc/pam.d/sddm"
+"etc/pam.d/sddm-autologin" = "/etc/pam.d/sddm-autologin"
+"etc/pam.d/sddm-greeter" = "/etc/pam.d/sddm-greeter"
+"etc/systemd/system/display-manager.service" = "/etc/systemd/system/display-manager.service"

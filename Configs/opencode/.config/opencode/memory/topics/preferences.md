@@ -105,3 +105,8 @@
   date: 2026-12-17
   tags: [grilling,questions,batches,planning]
   fact: User allows batched clarifying questions when needed (a single question is also fine) and wants planning before implementation.
+
+- id: preferences-021
+  date: 2026-12-26
+  tags: [markdown,report,output,file,docs,directory]
+  fact: When the user asks for a Markdown report, write it to an actual Markdown file inside the current working directory's docs/ directory (create docs/ if needed; e.g. $PWD/docs/<name>.md), not just chat output or the repo root.

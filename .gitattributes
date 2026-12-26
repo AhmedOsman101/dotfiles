@@ -39,3 +39,8 @@ Configs/oh-my-pi/.omp/agent/sessions/**        filter=git-crypt diff=git-crypt
 Configs/oh-my-pi/.omp/agent/memories/**        filter=git-crypt diff=git-crypt
 # Opencode
 Configs/opencode/.config/opencode/service.json filter=git-crypt diff=git-crypt
+
+# --- KDE --- #
+Configs/kde/.config/kdeconnect/**       filter=git-crypt diff=git-crypt
+Configs/kde/.local/share/kwalletd/**    filter=git-crypt diff=git-crypt
+Configs/kde/.local/share/krdpserver/**  filter=git-crypt diff=git-crypt
