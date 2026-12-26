@@ -134,7 +134,7 @@
   tags: [arch,desktop,xfce,kde,migration,plasma,nvidia]
   fact: User's Arch desktop runs Plasma 6.7.5 on X11 with SDDM (archcraft theme), NVIDIA GTX 660 using nvidia-470xx-dkms, 1440x900 HDMI monitor, PipeWire, NetworkManager; custom theme stack adw-gtk3-dark/Catppuccin-Mocha-Lavender-Dark, YAMIS icons, Bibata-Modern-Ice cursor, Kvantum NoMansSkyJux, sxhkd/copyq/ulauncher/kitty/dolphin/flameshot; planning migration from KDE to XFCE (X11).
 
-- id: environment-025
+- id: environment-026
   date: 2026-12-26
-  tags: [rustow,kde,backup,arch,xfce,dotfiles]
-  fact: KDE backup done via rustow (2026-12-26): Configs/kde linked (KDE configs/data/state + YAMIS + .local/src/Mystical-Blue-Theme, SysPeek, nomansky); Configs/kde-system is root-mapped in rustow config (link with `rustow link --as-root --force kde-system`, verify with `rustow -n link kde-system`). Dotfiles repo has public GitHub remote, uncommitted new/untracked files including sensitive KDE Connect/KWallet/krdp files; XFCE not installed yet.
+  tags: [kde,dotfiles,rustow,git,github,backup,push,ssh]
+  fact: KDE backup finalized in rustow package Configs/kde (commit d698e720, pushed to GitHub main via SSH git@github.com:AhmedOsman101/dotfiles.git after HTTPS push timed out HTTP 408). Configs/kde now contains only sane config/theme/assets; runtime dirs (klipper, kactivitymanagerd, okular, KDE, ktouch, kate, kwrite, ark, knewstuff3, kscreen, kded6, krunnerstaterc, libkunitconversion, kpeoplevcard, stalefiles, .local/state, .config/session) were moved back to real $HOME, and kde package is linked per-file via rustow fold_ignore=["kde"] (5353 links). 9/10 Configs/kde-system root mappings are symlinked; only /etc/systemd/system/display-manager.service remains pending sudo/rustow link. gnupg gpg.conf already has explicit keyserver hkps://keyserver.ubuntu.com:443. Local unreachable history incl. rejected secret commit 25ccabd2 pruned.
