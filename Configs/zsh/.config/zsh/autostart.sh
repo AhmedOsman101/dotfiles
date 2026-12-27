@@ -14,6 +14,7 @@ programs=(
   'sxhkd'
   'omniroute'
   'opencode'
+  'edges'
   # '9router'
   # 'thunar'
   # 'dunst'
@@ -57,6 +58,9 @@ omniroute --tray --no-open --port 8082
 
 # ---- Headroom ---- #
 # headroom proxy &
+
+# --- Edges --- #
+edges --topleft skippy-xd &
 
 # ---- OpenCode ---- #
 opencode service restart
