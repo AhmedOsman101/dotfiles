@@ -54,7 +54,7 @@ if [[ -z "${DBUS_SESSION_BUS_ADDRESS}" ]]; then
 fi
 
 # ---- Omniroute ---- #
-omniroute --tray --no-open --port 8082
+omniroute &
 
 # ---- Headroom ---- #
 # headroom proxy &
@@ -63,7 +63,7 @@ omniroute --tray --no-open --port 8082
 edges --topleft skippy-xd &
 
 # ---- OpenCode ---- #
-opencode service restart
+opencode service start
 
 # ---- Start Spotify listener ---- #
 # systemctl --user start spotify-listener &
