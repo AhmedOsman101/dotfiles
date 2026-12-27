@@ -60,7 +60,7 @@ omniroute &
 # headroom proxy &
 
 # --- Edges --- #
-edges --topleft skippy-xd &
+edges --config &
 
 # ---- OpenCode ---- #
 opencode service start
