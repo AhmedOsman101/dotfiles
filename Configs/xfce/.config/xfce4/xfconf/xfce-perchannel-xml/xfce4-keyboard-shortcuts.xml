@@ -58,9 +58,6 @@
       <property name="XF86Display" type="string" value="xfce4-display-settings --minimal"/>
       <property name="override" type="bool" value="true"/>
       <property name="&lt;Super&gt;Escape" type="string" value="xkill"/>
-      <property name="XF86AudioLowerVolume" type="string" value="pamixer -d 5"/>
-      <property name="XF86AudioRaiseVolume" type="string" value="pamixer -i 5"/>
-      <property name="XF86AudioMute" type="string" value="pamixer -t"/>
       <property name="XF86AudioPrev" type="string" value="playerctl previous"/>
       <property name="XF86AudioNext" type="string" value="playerctl next"/>
       <property name="XF86AudioPlay" type="string" value="playerctl play-pause"/>

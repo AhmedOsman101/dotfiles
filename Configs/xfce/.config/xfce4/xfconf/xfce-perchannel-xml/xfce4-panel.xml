@@ -13,48 +13,51 @@
       <property name="icon-size" type="uint" value="24"/>
       <property name="size" type="uint" value="48"/>
       <property name="plugin-ids" type="array">
-        <value type="int" value="1"/>
-        <value type="int" value="4"/>
-        <value type="int" value="3"/>
-        <value type="int" value="5"/>
         <value type="int" value="6"/>
-        <value type="int" value="7"/>
-        <value type="int" value="8"/>
+        <value type="int" value="5"/>
         <value type="int" value="9"/>
+        <value type="int" value="23"/>
         <value type="int" value="10"/>
+        <value type="int" value="8"/>
+        <value type="int" value="22"/>
+        <value type="int" value="13"/>
+        <value type="int" value="14"/>
+        <value type="int" value="17"/>
+        <value type="int" value="20"/>
+        <value type="int" value="19"/>
+        <value type="int" value="21"/>
       </property>
       <property name="mode" type="uint" value="0"/>
-      <property name="background-style" type="uint" value="0"/>
+      <property name="background-style" type="uint" value="1"/>
+      <property name="background-rgba" type="array">
+        <value type="double" value="0.043137254901960791"/>
+        <value type="double" value="0.062745098039215727"/>
+        <value type="double" value="0.10196078431372549"/>
+        <value type="double" value="1"/>
+      </property>
     </property>
     <property name="panel-2" type="empty">
       <property name="autohide-behavior" type="uint" value="1"/>
       <property name="position" type="string" value="p=10;x=0;y=0"/>
-      <property name="length" type="uint" value="1"/>
+      <property name="length" type="double" value="1"/>
       <property name="position-locked" type="bool" value="true"/>
-      <property name="size" type="uint" value="48"/>
+      <property name="size" type="uint" value="50"/>
       <property name="plugin-ids" type="array">
-        <value type="int" value="11"/>
+        <value type="int" value="3"/>
         <value type="int" value="12"/>
-        <value type="int" value="13"/>
-        <value type="int" value="14"/>
-        <value type="int" value="15"/>
-        <value type="int" value="16"/>
+        <value type="int" value="11"/>
+        <value type="int" value="4"/>
       </property>
-      <property name="icon-size" type="uint" value="0"/>
+      <property name="icon-size" type="uint" value="35"/>
+      <property name="enter-opacity" type="uint" value="100"/>
+      <property name="leave-opacity" type="uint" value="100"/>
     </property>
   </property>
   <property name="plugins" type="empty">
-    <property name="plugin-1" type="string" value="applicationsmenu"/>
-    <property name="plugin-3" type="string" value="separator">
-      <property name="expand" type="bool" value="true"/>
-      <property name="style" type="uint" value="0"/>
-    </property>
-    <property name="plugin-5" type="string" value="separator">
-      <property name="style" type="uint" value="0"/>
-    </property>
     <property name="plugin-6" type="string" value="systray">
       <property name="square-icons" type="bool" value="true"/>
       <property name="known-legacy-items" type="array">
+        <value type="string" value="wi-fi network connection “ahly/1907” active: ahly/1907 (44%)"/>
         <value type="string" value="networkmanager applet"/>
         <value type="string" value="xfce4-power-manager"/>
         <value type="string" value="clipman"/>
@@ -68,40 +71,17 @@
         <value type="string" value="CopyQ_copyq"/>
       </property>
     </property>
-    <property name="plugin-7" type="string" value="separator">
-      <property name="style" type="uint" value="0"/>
-    </property>
     <property name="plugin-8" type="string" value="clock">
       <property name="mode" type="uint" value="2"/>
       <property name="show-week-numbers" type="bool" value="true"/>
       <property name="digital-time-format" type="string" value="%I:%M %p"/>
+      <property name="digital-layout" type="uint" value="1"/>
+      <property name="digital-time-font" type="string" value="Sans 10"/>
     </property>
-    <property name="plugin-9" type="string" value="separator">
-      <property name="style" type="uint" value="0"/>
+    <property name="plugin-11" type="string" value="showdesktop">
+      <property name="show-on-hover" type="bool" value="true"/>
     </property>
-    <property name="plugin-10" type="string" value="actions"/>
-    <property name="plugin-11" type="string" value="showdesktop"/>
     <property name="plugin-12" type="string" value="separator"/>
-    <property name="plugin-13" type="string" value="launcher">
-      <property name="items" type="array">
-        <value type="string" value="17983054131.desktop"/>
-      </property>
-    </property>
-    <property name="plugin-14" type="string" value="launcher">
-      <property name="items" type="array">
-        <value type="string" value="17983054132.desktop"/>
-      </property>
-    </property>
-    <property name="plugin-15" type="string" value="launcher">
-      <property name="items" type="array">
-        <value type="string" value="17983054133.desktop"/>
-      </property>
-    </property>
-    <property name="plugin-16" type="string" value="launcher">
-      <property name="items" type="array">
-        <value type="string" value="17983054134.desktop"/>
-      </property>
-    </property>
     <property name="clipman" type="empty">
       <property name="tweaks" type="empty">
         <property name="paste-on-activate" type="uint" value="0"/>
@@ -110,6 +90,117 @@
         <property name="max-texts-in-history" type="uint" value="150"/>
       </property>
     </property>
-    <property name="plugin-4" type="string" value="tasklist"/>
+    <property name="plugin-3" type="string" value="whiskermenu"/>
+    <property name="plugin-4" type="string" value="tasklist">
+      <property name="flat-buttons" type="bool" value="false"/>
+      <property name="show-labels" type="bool" value="false"/>
+      <property name="show-handle" type="bool" value="false"/>
+      <property name="show-tooltips" type="bool" value="true"/>
+      <property name="grouping" type="bool" value="true"/>
+      <property name="show-wireframes" type="bool" value="false"/>
+    </property>
+    <property name="plugin-5" type="string" value="pulseaudio">
+      <property name="enable-keyboard-shortcuts" type="bool" value="true"/>
+      <property name="play-sound" type="bool" value="true"/>
+      <property name="rec-indicator-persistent" type="bool" value="false"/>
+      <property name="multimedia-keys-to-all" type="bool" value="true"/>
+      <property name="enable-wnck" type="bool" value="true"/>
+      <property name="known-players" type="string" value="Thorium"/>
+    </property>
+    <property name="plugin-9" type="string" value="xkb">
+      <property name="display-type" type="uint" value="2"/>
+      <property name="display-name" type="uint" value="1"/>
+      <property name="display-scale" type="uint" value="43"/>
+      <property name="caps-lock-indicator" type="bool" value="false"/>
+      <property name="show-notifications" type="bool" value="true"/>
+      <property name="display-tooltip-icon" type="bool" value="true"/>
+      <property name="group-policy" type="uint" value="0"/>
+    </property>
+    <property name="plugin-10" type="string" value="separator">
+      <property name="expand" type="bool" value="true"/>
+      <property name="style" type="uint" value="0"/>
+    </property>
+    <property name="plugin-13" type="string" value="separator">
+      <property name="expand" type="bool" value="true"/>
+      <property name="style" type="uint" value="0"/>
+    </property>
+    <property name="plugin-14" type="string" value="genmon">
+      <property name="command" type="string" value="/home/othman/scripts/system-stats -n"/>
+      <property name="use-label" type="bool" value="false"/>
+      <property name="text" type="string" value="(genmon)"/>
+      <property name="update-period" type="int" value="2000"/>
+      <property name="enable-single-row" type="bool" value="true"/>
+      <property name="font" type="string" value="JetBrainsMonoNF Nerd Font Semi-Bold 11"/>
+    </property>
+    <property name="plugin-17" type="string" value="genmon">
+      <property name="command" type="string" value="bash -c &apos;printf &quot;  &quot;; /home/othman/scripts/net-speed --once&apos;"/>
+      <property name="use-label" type="bool" value="false"/>
+      <property name="text" type="string" value="(genmon)"/>
+      <property name="update-period" type="int" value="1000"/>
+      <property name="enable-single-row" type="bool" value="true"/>
+      <property name="font" type="string" value="JetBrainsMonoNF Nerd Font Semi-Bold 11"/>
+    </property>
+    <property name="plugin-19" type="string" value="actions">
+      <property name="items" type="array">
+        <value type="string" value="-lock-screen"/>
+        <value type="string" value="+switch-user"/>
+        <value type="string" value="+separator"/>
+        <value type="string" value="+suspend"/>
+        <value type="string" value="-hibernate"/>
+        <value type="string" value="-hybrid-sleep"/>
+        <value type="string" value="-separator"/>
+        <value type="string" value="+shutdown"/>
+        <value type="string" value="+restart"/>
+        <value type="string" value="+separator"/>
+        <value type="string" value="+logout"/>
+        <value type="string" value="-logout-dialog"/>
+      </property>
+      <property name="button-title" type="uint" value="3"/>
+      <property name="appearance" type="uint" value="1"/>
+      <property name="custom-title" type="string" value="⏻"/>
+    </property>
+    <property name="plugin-20" type="string" value="separator">
+      <property name="style" type="uint" value="0"/>
+    </property>
+    <property name="plugin-21" type="string" value="separator">
+      <property name="style" type="uint" value="0"/>
+      <property name="expand" type="bool" value="false"/>
+    </property>
+    <property name="plugin-22" type="string" value="weather">
+      <property name="location" type="empty">
+        <property name="name" type="string" value="القاهرة, مصر"/>
+        <property name="latitude" type="string" value="30.044388"/>
+        <property name="longitude" type="string" value="31.235726"/>
+      </property>
+      <property name="msl" type="int" value="22"/>
+      <property name="timezone" type="string" value="Africa/Cairo"/>
+      <property name="offset" type="string" value="+02:00"/>
+      <property name="cache-max-age" type="int" value="172800"/>
+      <property name="power-saving" type="bool" value="true"/>
+      <property name="units" type="empty">
+        <property name="temperature" type="int" value="0"/>
+        <property name="pressure" type="int" value="2"/>
+        <property name="windspeed" type="int" value="0"/>
+        <property name="precipitation" type="int" value="0"/>
+        <property name="altitude" type="int" value="0"/>
+        <property name="apparent-temperature" type="int" value="2"/>
+      </property>
+      <property name="round" type="bool" value="true"/>
+      <property name="single-row" type="bool" value="true"/>
+      <property name="tooltip-style" type="int" value="1"/>
+      <property name="forecast" type="empty">
+        <property name="layout" type="int" value="1"/>
+        <property name="days" type="int" value="5"/>
+      </property>
+      <property name="theme-dir" type="string" value="/usr/share/xfce4/weather/icons/liquid-dark"/>
+      <property name="scrollbox" type="empty">
+        <property name="show" type="bool" value="true"/>
+        <property name="animate" type="bool" value="true"/>
+        <property name="lines" type="int" value="1"/>
+        <property name="color" type="string" value="rgba(0,0,0,0)"/>
+        <property name="use-color" type="bool" value="false"/>
+      </property>
+    </property>
+    <property name="plugin-23" type="string" value="notification-plugin"/>
   </property>
 </channel>

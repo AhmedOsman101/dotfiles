@@ -1,4 +1,4 @@
-WebBrowser=zen-browser
+WebBrowser=custom-WebBrowser
 MailReader=betterbird
 FileManager=dolphin
 TerminalEmulator=kitty
