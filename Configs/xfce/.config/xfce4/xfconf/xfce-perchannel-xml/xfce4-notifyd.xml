@@ -1,0 +1,22 @@
+<?xml version="1.1" encoding="UTF-8"?>
+
+<channel name="xfce4-notifyd" version="1.0">
+  <property name="log-max-size-enabled" type="bool" value="true"/>
+  <property name="applications" type="empty">
+    <property name="known_applications" type="array">
+      <value type="string" value="eu.betterbird.Betterbird"/>
+      <value type="string" value="freebuff"/>
+      <value type="string" value="Kill Window"/>
+      <value type="string" value="kitty"/>
+      <value type="string" value="org.freedesktop.network-manager-applet"/>
+      <value type="string" value="org.kde.kded6"/>
+      <value type="string" value="Xfce4-notifyd settings"/>
+      <value type="string" value="xfce4-settings-helper"/>
+      <value type="string" value="zen"/>
+      <value type="string" value="zsh"/>
+    </property>
+  </property>
+  <property name="date-time-custom-format" type="string" value="%a %H:%M:%S"/>
+  <property name="theme" type="string" value="Default"/>
+  <property name="show-text-with-gauge" type="bool" value="true"/>
+</channel>
