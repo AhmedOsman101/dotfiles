@@ -188,13 +188,13 @@
         "command": ["mgrep", "mcp"],
         "enabled": false
       },
-      "context7": {
+      "Context7": {
         "type": "remote",
         "url": "https://mcp.context7.com/mcp/oauth",
         "timeout": 5000,
         "enabled": false
       },
-      "github": {
+      "GitHub": {
         "type": "remote",
         "url": "https://api.githubcopilot.com/mcp",
         "timeout": 5000,
@@ -203,22 +203,12 @@
         },
         "enabled": false
       },
-      "chrome-devtools": {
-        "type": "local",
-        "command": [
-          "bunx",
-          "chrome-devtools-mcp@latest",
-          "--executable-path=/usr/bin/thorium-browser-avx2",
-          "--no-usage-statistics"
-        ],
-        "enabled": false
-      },
-      "codegraph": {
+      "CodeGraph": {
         "type": "local",
         "command": ["codegraph", "serve", "--mcp"],
         "enabled": true
       },
-      "ddg-search": {
+      "DuckDuckGo": {
         "type": "local",
         "command": [
           "uvx",
@@ -229,12 +219,12 @@
         "protocol": "2026-07-28",
         "enabled": true
       },
-      "bun-docs": {
+      "Bun Docs": {
         "type": "remote",
         "url": "https://bun.com/docs/mcp",
         "enabled": false
       },
-      "browse": {
+      "Browse": {
         "type": "local",
         "command": ["/home/othman/.local/bin/browse", "mcp"],
         "environment": {
@@ -243,12 +233,12 @@
         "cwd": "/home/othman",
         "pool": true
       },
-      "headroom": {
+      "Headroom": {
         "type": "local",
         "command": ["/home/othman/.local/bin/headroom", "mcp", "serve"],
         "enabled": false
       },
-      "qemu-multi": {
+      "QEMU": {
         "type": "local",
         "command": [
           "/home/othman/.venvs/qemu-mcp/bin/python",
@@ -266,12 +256,12 @@
         },
         "enabled": false
       },
-      "quicktype": {
+      "QuickType": {
         "type": "remote",
         "url": "https://mcp.quicktype.io/mcp",
         "enabled": true
       },
-      "blood-browser": {
+      "Blood Browser": {
         "type": "local",
         "command": ["/home/othman/.local/bin/blood-browser", "mcp"],
         "enabled": true
