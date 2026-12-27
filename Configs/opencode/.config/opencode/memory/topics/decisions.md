@@ -171,3 +171,9 @@
   tags: [java-gui,SmartPaint,JavaFX,assignment2]
   project: java-gui
   fact: SmartPaint (Assignment II) source of truth is the official PDF at ~/Documents/Semester-1/Java Programming II/Assignments/Assignment 2/; Lecture 1's Swing/JDesktopPane spec is explicitly not valid, JavaFX Canvas + GraphicsContext is mandated.
+
+- id: decisions-029
+  date: 2026-12-27
+  tags: [pass-gui-rs, tauri, migration, architecture]
+  project: pass-gui-rs
+  fact: pass-gui-rs migrates pass-gui from Neutralinojs to Tauri 2 via client/src/lib/tauri-bridge.ts compatibility layer over 21 Rust primitive commands; config path parity preserved (com.github.passgui, <config>/pass-gui/config.toml); tests deferred per user.

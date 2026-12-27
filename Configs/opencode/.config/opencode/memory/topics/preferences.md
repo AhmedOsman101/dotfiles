@@ -110,3 +110,8 @@
   date: 2026-12-26
   tags: [markdown,report,output,file,docs,directory]
   fact: When the user asks for a Markdown report, write it to an actual Markdown file inside the current working directory's docs/ directory (create docs/ if needed; e.g. $PWD/docs/<name>.md), not just chat output or the repo root.
+
+- id: preferences-022
+  date: 2026-12-27
+  tags: [shell, timeout, app execution]
+  fact: Always run the app with an explicit timeout so it cannot hang forever; user AFK sessions authorize incremental commits and small-wins-first execution.
