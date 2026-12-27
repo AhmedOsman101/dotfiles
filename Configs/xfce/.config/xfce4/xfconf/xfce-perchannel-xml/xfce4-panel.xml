@@ -57,6 +57,8 @@
     <property name="plugin-6" type="string" value="systray">
       <property name="square-icons" type="bool" value="true"/>
       <property name="known-legacy-items" type="array">
+        <value type="string" value="wi-fi network connection “ahly/1907” active: ahly/1907 (62%)"/>
+        <value type="string" value="wi-fi network connection “ahly/1907” active: ahly/1907 (56%)"/>
         <value type="string" value="wi-fi network connection “ahly/1907” active: ahly/1907 (44%)"/>
         <value type="string" value="networkmanager applet"/>
         <value type="string" value="xfce4-power-manager"/>
@@ -130,7 +132,7 @@
       <property name="text" type="string" value="(genmon)"/>
       <property name="update-period" type="int" value="2000"/>
       <property name="enable-single-row" type="bool" value="true"/>
-      <property name="font" type="string" value="JetBrainsMonoNF Nerd Font Bold 10"/>
+      <property name="font" type="string" value="JetBrainsMonoNF Nerd Font Semi-Bold 11"/>
     </property>
     <property name="plugin-17" type="string" value="genmon">
       <property name="command" type="string" value="/home/othman/scripts/net-speed --once"/>
@@ -138,7 +140,7 @@
       <property name="text" type="string" value="(genmon)"/>
       <property name="update-period" type="int" value="1000"/>
       <property name="enable-single-row" type="bool" value="true"/>
-      <property name="font" type="string" value="JetBrainsMonoNF Nerd Font Bold 10"/>
+      <property name="font" type="string" value="JetBrainsMonoNF Nerd Font Semi-Bold 11"/>
     </property>
     <property name="plugin-19" type="string" value="actions">
       <property name="items" type="array">
