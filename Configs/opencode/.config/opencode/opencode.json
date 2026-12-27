@@ -182,93 +182,100 @@
     "task": "allow"
   },
   "mcp": {
-    "mgrep": {
-      "type": "local",
-      "command": ["mgrep", "mcp"],
-      "enabled": false
-    },
-    "context7": {
-      "type": "remote",
-      "url": "https://mcp.context7.com/mcp/oauth",
-      "timeout": 5000,
-      "enabled": false
-    },
-    "github": {
-      "type": "remote",
-      "url": "https://api.githubcopilot.com/mcp",
-      "timeout": 5000,
-      "headers": {
-        "Authorization": "Bearer {env:GITHUB_TOKEN}"
+    "servers": {
+      "mgrep": {
+        "type": "local",
+        "command": ["mgrep", "mcp"],
+        "enabled": false
       },
-      "enabled": false
-    },
-    "chrome-devtools": {
-      "type": "local",
-      "command": [
-        "bunx",
-        "chrome-devtools-mcp@latest",
-        "--executable-path=/usr/bin/thorium-browser-avx2",
-        "--no-usage-statistics"
-      ],
-      "enabled": false
-    },
-    "codegraph": {
-      "type": "local",
-      "command": ["codegraph", "serve", "--mcp"],
-      "enabled": true
-    },
-    "ddg-search": {
-      "type": "local",
-      "command": [
-        "uvx",
-        "--with",
-        "duckduckgo-mcp-server[browser]",
-        "duckduckgo-mcp-server"
-      ],
-      "protocol": "2026-07-28",
-      "enabled": true
-    },
-    "bun-docs": {
-      "type": "remote",
-      "url": "https://bun.com/docs/mcp",
-      "enabled": false
-    },
-    "browse": {
-      "type": "local",
-      "command": ["/home/othman/.local/bin/browse", "mcp"],
-      "environment": {
-        "OPENCODE_BROWSER_RUNTIME": "auto-update"
+      "context7": {
+        "type": "remote",
+        "url": "https://mcp.context7.com/mcp/oauth",
+        "timeout": 5000,
+        "enabled": false
       },
-      "cwd": "/home/othman",
-      "pool": true
-    },
-    "headroom": {
-      "type": "local",
-      "command": ["/home/othman/.local/bin/headroom", "mcp", "serve"],
-      "enabled": false
-    },
-    "qemu-multi": {
-      "type": "local",
-      "command": [
-        "/home/othman/.venvs/qemu-mcp/bin/python",
-        "/home/othman/programs/mcp-qemu-vm-multi/server.py"
-      ],
-      "environment": {
-        "VM_NAME": "voidlinux",
-        "VM_CONFIG": "/home/othman/.config/mcp-qemu-vm/vms.json",
-        "VM_HOST": "192.168.122.187",
-        "VM_USER": "othman",
-        "VM_PORT": "22",
-        "VM_DISPLAY": ":0",
-        "VM_IDENTITY": "/home/othman/.ssh/id_ed25519",
-        "VM_LOCALE": "C.UTF-8"
+      "github": {
+        "type": "remote",
+        "url": "https://api.githubcopilot.com/mcp",
+        "timeout": 5000,
+        "headers": {
+          "Authorization": "Bearer {env:GITHUB_TOKEN}"
+        },
+        "enabled": false
       },
-      "enabled": false
-    },
-    "quicktype": {
-      "type": "remote",
-      "url": "https://mcp.quicktype.io/mcp",
-      "enabled": true
+      "chrome-devtools": {
+        "type": "local",
+        "command": [
+          "bunx",
+          "chrome-devtools-mcp@latest",
+          "--executable-path=/usr/bin/thorium-browser-avx2",
+          "--no-usage-statistics"
+        ],
+        "enabled": false
+      },
+      "codegraph": {
+        "type": "local",
+        "command": ["codegraph", "serve", "--mcp"],
+        "enabled": true
+      },
+      "ddg-search": {
+        "type": "local",
+        "command": [
+          "uvx",
+          "--with",
+          "duckduckgo-mcp-server[browser]",
+          "duckduckgo-mcp-server"
+        ],
+        "protocol": "2026-07-28",
+        "enabled": true
+      },
+      "bun-docs": {
+        "type": "remote",
+        "url": "https://bun.com/docs/mcp",
+        "enabled": false
+      },
+      "browse": {
+        "type": "local",
+        "command": ["/home/othman/.local/bin/browse", "mcp"],
+        "environment": {
+          "OPENCODE_BROWSER_RUNTIME": "auto-update"
+        },
+        "cwd": "/home/othman",
+        "pool": true
+      },
+      "headroom": {
+        "type": "local",
+        "command": ["/home/othman/.local/bin/headroom", "mcp", "serve"],
+        "enabled": false
+      },
+      "qemu-multi": {
+        "type": "local",
+        "command": [
+          "/home/othman/.venvs/qemu-mcp/bin/python",
+          "/home/othman/programs/mcp-qemu-vm-multi/server.py"
+        ],
+        "environment": {
+          "VM_NAME": "voidlinux",
+          "VM_CONFIG": "/home/othman/.config/mcp-qemu-vm/vms.json",
+          "VM_HOST": "192.168.122.187",
+          "VM_USER": "othman",
+          "VM_PORT": "22",
+          "VM_DISPLAY": ":0",
+          "VM_IDENTITY": "/home/othman/.ssh/id_ed25519",
+          "VM_LOCALE": "C.UTF-8"
+        },
+        "enabled": false
+      },
+      "quicktype": {
+        "type": "remote",
+        "url": "https://mcp.quicktype.io/mcp",
+        "enabled": true
+      },
+      "blood-browser": {
+        "type": "local",
+        "command": ["/home/othman/.local/bin/blood-browser", "mcp"],
+        "enabled": true
+      }
     }
   },
   "plugins": [
@@ -437,7 +444,7 @@
             "context": 1048576,
             "output": 65536
           },
-          "reasoning": ["none", "low", "medium", "high", "xhigh", "max"],
+          "reasoning": true,
           "tool_call": true,
           "modalities": {
             "input": ["text", "image", "video", "audio", "pdf"],
@@ -450,7 +457,7 @@
             "context": 1048576,
             "output": 65536
           },
-          "reasoning": ["none", "low", "medium", "high", "xhigh", "max"],
+          "reasoning": true,
           "tool_call": true,
           "modalities": {
             "input": ["text", "image", "video", "audio", "pdf"],

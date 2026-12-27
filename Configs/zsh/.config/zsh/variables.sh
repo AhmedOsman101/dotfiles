@@ -318,5 +318,6 @@ PATH="${PATH}:/opt/google/chrome/"                      # Chrome browser
 PATH="${PATH}:${XDG_DATA_HOME}/../bin"                  # UV Binaries
 PATH="${PATH}:${HOME}/.lmstudio/bin"                    # LM Studio (lms) CLI
 PATH="${PATH}:${ASDF_DATA_DIR}/shims"                   # asdf shims
+PATH="${PATH}:${HOME}/.blood/bin"                       # Blood language
 
 export PATH
