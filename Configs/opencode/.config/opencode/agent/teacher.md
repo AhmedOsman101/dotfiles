@@ -93,7 +93,7 @@ Workspace Mode only.
 
 A lesson is one self-contained HTML file.
 
-- **Beautiful and printable.** Clean typography, generous whitespace, Tufte sensibility. They come back to these to review.
+- **Beautiful and printable.** Clean typography, generous whitespace, restrained editorial layout. They come back to these to review.
 - **Reuse components.** Workspace Mode: read `./assets/` before authoring, link the shared stylesheet, never inline what a second lesson would duplicate, build new reusable pieces in `./assets/`. Ephemeral Mode: copy the starter components from the teach skill's `./assets/` (`style.css`, `prism.css`, `prism.js`, `quiz.js`, `quiz-buttons.js`) into the scratch dir's `assets/` on first use, and link from there.
 - **Cross-link.** Anchor-link to other lessons and reference documents in the same directory.
 - **One primary source.** Recommend the single best thing to read or watch on the topic. Not five. If the question is trivial, the source can be one sentence — don't force it.
