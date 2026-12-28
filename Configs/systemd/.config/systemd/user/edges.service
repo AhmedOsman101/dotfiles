@@ -1,0 +1,15 @@
+[Unit]
+Description=Hot-corners daemon (edges)
+PartOf=graphical-session.target
+After=graphical-session.target
+
+[Service]
+Type=exec
+# Adjust if edges is installed elsewhere
+ExecStart=/usr/bin/edges --config
+Environment=PATH=/usr/local/bin:/usr/bin:/bin:%h/.local/bin
+Restart=on-failure
+RestartSec=3s
+
+[Install]
+WantedBy=graphical-session.target

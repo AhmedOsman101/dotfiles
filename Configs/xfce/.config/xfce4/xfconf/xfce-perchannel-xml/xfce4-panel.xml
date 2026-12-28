@@ -22,10 +22,13 @@
         <value type="int" value="13"/>
         <value type="int" value="14"/>
         <value type="int" value="1"/>
+        <value type="int" value="2"/>
         <value type="int" value="17"/>
+        <value type="int" value="21"/>
         <value type="int" value="20"/>
         <value type="int" value="19"/>
-        <value type="int" value="21"/>
+        <value type="int" value="7"/>
+        <value type="int" value="15"/>
       </property>
       <property name="mode" type="uint" value="0"/>
       <property name="background-style" type="uint" value="1"/>
@@ -57,6 +60,7 @@
     <property name="plugin-6" type="string" value="systray">
       <property name="square-icons" type="bool" value="true"/>
       <property name="known-legacy-items" type="array">
+        <value type="string" value="wi-fi network connection “ahly/1907” active: ahly/1907 (61%)"/>
         <value type="string" value="wi-fi network connection “ahly/1907” active: ahly/1907 (62%)"/>
         <value type="string" value="wi-fi network connection “ahly/1907” active: ahly/1907 (56%)"/>
         <value type="string" value="wi-fi network connection “ahly/1907” active: ahly/1907 (44%)"/>
@@ -107,7 +111,7 @@
       <property name="rec-indicator-persistent" type="bool" value="false"/>
       <property name="multimedia-keys-to-all" type="bool" value="true"/>
       <property name="enable-wnck" type="bool" value="true"/>
-      <property name="known-players" type="string" value="Thorium"/>
+      <property name="known-players" type="string" value="Thorium;zen"/>
     </property>
     <property name="plugin-9" type="string" value="xkb">
       <property name="display-type" type="uint" value="2"/>
@@ -125,14 +129,6 @@
     <property name="plugin-13" type="string" value="separator">
       <property name="expand" type="bool" value="true"/>
       <property name="style" type="uint" value="0"/>
-    </property>
-    <property name="plugin-14" type="string" value="genmon">
-      <property name="command" type="string" value="/home/othman/scripts/system-stats -n"/>
-      <property name="use-label" type="bool" value="false"/>
-      <property name="text" type="string" value="(genmon)"/>
-      <property name="update-period" type="int" value="2000"/>
-      <property name="enable-single-row" type="bool" value="true"/>
-      <property name="font" type="string" value="JetBrainsMonoNF Nerd Font Semi-Bold 11"/>
     </property>
     <property name="plugin-17" type="string" value="genmon">
       <property name="command" type="string" value="/home/othman/scripts/net-speed --once"/>
@@ -171,6 +167,23 @@
     <property name="plugin-23" type="string" value="notification-plugin"/>
     <property name="plugin-1" type="string" value="separator">
       <property name="style" type="uint" value="0"/>
+    </property>
+    <property name="plugin-2" type="string" value="separator">
+      <property name="style" type="uint" value="0"/>
+    </property>
+    <property name="plugin-7" type="string" value="separator">
+      <property name="style" type="uint" value="0"/>
+    </property>
+    <property name="plugin-15" type="string" value="separator">
+      <property name="style" type="uint" value="0"/>
+    </property>
+    <property name="plugin-14" type="string" value="genmon">
+      <property name="command" type="string" value="/home/othman/scripts/system-stats --once -n"/>
+      <property name="use-label" type="bool" value="false"/>
+      <property name="text" type="string" value="(genmon)"/>
+      <property name="update-period" type="int" value="2000"/>
+      <property name="enable-single-row" type="bool" value="true"/>
+      <property name="font" type="string" value="JetBrainsMonoNF Nerd Font Semi-Bold 11"/>
     </property>
   </property>
 </channel>

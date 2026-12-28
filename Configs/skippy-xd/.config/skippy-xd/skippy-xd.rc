@@ -12,40 +12,18 @@
 #
 # opacity is an integer in the range of 0-255
 #
-
 # For system config options, stop and then start new skippy daemon
 # To reload config options
 # All other config options can be reloaded on the fly
 # With skippy-xd --config-reload
 
-[system]
-
-# File path for client-to-daemon communication
-daemonPath = /tmp/skippy-xd-fifo
-
-# File path for daemon-to-client communication
-clientPath = /tmp/skippy-xd-fofi
-
-# Frequency to update pixmaps
-updateFreq = 1.0
-
-# This queries the list of windows
-# Depending on your window manager, you may want to choose between
-# XQueryTree, _NET_CLIENT_LIST, _WIN_CLIENT_LIST
-# If you see missing windows, or windows that you did not expect,
-# Try a different option
-clientList = _NET_CLIENT_LIST
-
-# when compositors such as picom are not used
-# turn on pseudo-transparency
-pseudoTrans = true
-
 [general]
-distance = 20
+distance = 50
 useNetWMFullscreen = true
 ignoreSkipTaskbar = true
-updateFreq = 1.0
-lazyTrans = true
+# Lower than 10.0 reduces idle CPU; set negative if you only want render-time updates
+updateFreq = 20.0
+lazyTrans = false
 pipePath = /tmp/skippy-xd-fifo
 movePointerOnStart = true
 movePointerOnSelect = true
@@ -54,7 +32,8 @@ switchDesktopOnActivate = false
 useNameWindowPixmap = false
 forceNameWindowPixmap = false
 includeFrame = true
-allowUpscale = false
+allowUpscale = true
+# Set true if you want windows from all Xfce workspaces in the picker
 showAllDesktops = true
 showUnmapped = true
 preferredIconSize = 48
@@ -87,7 +66,7 @@ background = #404040
 opacity = 128
 text = #ffffff
 textShadow = black
-# font = fixed-11:weight=bold
+font = fixed-11:weight=bold
 
 [bindings]
 miwMouse1 = focus
