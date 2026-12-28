@@ -37,12 +37,6 @@
   tags: [opencode,subagent,senior-review,agent-id]
   fact: In this OpenCode setup the subagent tool rejects agent ids `senior-review` and `senior_review` (error: 'Unknown agent'); the working id for the senior-review role is `senior-reviewer`.
 
-- id: environment-008
-  date: 2026-11-19
-  tags: [neutralino fork,pnpm update,dependency version,pass-gui]
-  project: pass-gui
-  fact: pass-gui pins @neutralinojs/lib to the GitHub fork github:AhmedOsman101/neutralino.js#pnpm (see root package.json + pnpm-lock.yaml codeload tarball). The fork's package.json version is 6.9.0 — identical to stock npm 6.9.0 — so the version number alone cannot tell fork from npm; do not flag a fork->npm swap based on version alone. 'pnpm update' bumps many resolved versions in node_modules but package.json uses caret ranges, so the fork spec stays; if the lockfile is reverted, node_modules drift is local-only.
-
 - id: environment-009
   date: 2026-11-20
   tags: [samba, virbr0, boot-order, cifs]
@@ -143,3 +137,8 @@
   date: 2026-12-26
   tags: [arch,nvidia,gtx660,xorg,sddm,ignorepkg,nvidia-470xx]
   fact: Host has GTX 660 (Kepler GK106) on nvidia-470xx (EOL; incompatible with xorg-server 26.1+ ABI 28). Fixed 2026-12-26 by downgrading and pinning xorg-server/xorg-server-common (21.1.25-1), xf86-input-libinput (1.5.0-1), and xf86-video-dummy (0.4.1-3) in /etc/pacman.conf IgnorePkg; nettle3 is installed alongside nettle 4.
+
+- id: environment-008
+  date: 2026-12-28
+  tags: [opencode,agents,mentor,configuration]
+  fact: Mentor agent added at /home/othman/dotfiles/Configs/opencode/.config/opencode/agent/mentor.md: general-purpose summarizer/teacher/explainer, mode: primary, full permissions (same as teacher), color #2aa198.
