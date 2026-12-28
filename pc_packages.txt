@@ -5,6 +5,7 @@ advcpmv
 adw-gtk-theme
 age
 ai.storyteller.artcraft-launcher
+ai.storyteller.photocraft
 ai.storyteller.vectorcraft
 alacritty
 alsa-plugins
@@ -103,6 +104,7 @@ dunst
 dxvk-bin
 dysk
 ed
+edges
 emacs
 emmet-language-server
 entr
@@ -341,6 +343,7 @@ pipewire-onnx
 pipewire-pulse
 plasma-meta
 plasma-workspace
+playerctl
 plocate
 podman
 podman-compose
@@ -398,6 +401,7 @@ shellcheck
 shellharden
 shfmt
 shlorem
+skippy-xd-git
 slides
 smartmontools
 smassh-bin
