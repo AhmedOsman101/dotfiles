@@ -69,6 +69,7 @@
         <value type="string" value="wi-fi network connection “ahly/1907” active: ahly/1907 (60%)"/>
       </property>
       <property name="known-items" type="array">
+        <value type="string" value="FreeAI_status_icon_1"/>
         <value type="string" value="artcraft-launcher"/>
         <value type="string" value="Betterbird-systray-icon"/>
         <value type="string" value="omniroute-desktop_status_icon_1"/>
@@ -82,6 +83,7 @@
       <property name="digital-time-format" type="string" value="%I:%M %p"/>
       <property name="digital-layout" type="uint" value="1"/>
       <property name="digital-time-font" type="string" value="Sans 10"/>
+      <property name="digital-date-font" type="string" value="Sans 9"/>
     </property>
     <property name="plugin-11" type="string" value="showdesktop">
       <property name="show-on-hover" type="bool" value="true"/>
