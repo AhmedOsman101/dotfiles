@@ -16,7 +16,6 @@
         <value type="int" value="6"/>
         <value type="int" value="5"/>
         <value type="int" value="9"/>
-        <value type="int" value="23"/>
         <value type="int" value="10"/>
         <value type="int" value="8"/>
         <value type="int" value="13"/>
@@ -164,7 +163,6 @@
       <property name="style" type="uint" value="0"/>
       <property name="expand" type="bool" value="false"/>
     </property>
-    <property name="plugin-23" type="string" value="notification-plugin"/>
     <property name="plugin-1" type="string" value="separator">
       <property name="style" type="uint" value="0"/>
     </property>
