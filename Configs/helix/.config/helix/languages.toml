@@ -1,5 +1,14 @@
 indent = { tab-width = 2, unit = "  " }
 
+# --- Blood --- #
+[[language]]
+name = "blood"
+scope = "source.blood"
+file-types = ["blood"]
+comment-token = "//"
+indent = { tab-width = 2, unit = "  " }
+language-servers = ["blood"]
+
 # --- C --- #
 [[language]]
 name = "c"
@@ -687,6 +696,15 @@ args = ["--stdio"]
 command = "codebook-lsp"
 args = ["serve"]
 
+# --- Blood LSP --- #
+[language-server.blood]
+command = "blood"
+args = ["lsp"]
+
 [[grammar]]
 name = "kitty"
 source = { git = "https://github.com/Elcaten/zed-kitty", rev = "9257f32a63e671488ba44cd5ba1e8523daf23166", subdirectory = "grammar" }
+
+[[grammar]]
+name = "blood"
+source = { path = "/home/othman/.config/helix/runtime/grammars/sources/blood" }
