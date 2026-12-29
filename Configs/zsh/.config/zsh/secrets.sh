@@ -79,6 +79,7 @@ _vars=(
   ANTHROPIC_API_KEY
   BW_SESSION # Bitwarden CLI
   EXA_API_KEY
+  FREEAI_API_KEY
   GEMINI_API_KEY
   GITHUB_TOKEN
   GOOGLE_GENERATIVE_AI_API_KEY
@@ -101,6 +102,7 @@ _vars=(
 # ZAI_API_KEY="$(pass show z.ai 2>/dev/null)"
 BW_SESSION="$(pass show bitwarden/session 2>/dev/null)"
 EXA_API_KEY="$(pass show exa-search 2>/dev/null)"
+FREEAI_API_KEY="$(pass show freeai 2>/dev/null)"
 GEMINI_API_KEY="$(pass show gemini 2>/dev/null)"
 GITHUB_TOKEN="$(pass show github/tokens/main 2>/dev/null | head -1)"
 GOOGLE_GENERATIVE_AI_API_KEY="${GEMINI_API_KEY}"

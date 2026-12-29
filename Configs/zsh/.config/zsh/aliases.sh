@@ -71,6 +71,7 @@ alias gc="git clone"
 alias glc='git pull origin $(git_current_branch)'
 alias glo='git pull origin'
 alias gi='mk-gitignore'
+alias gitpick='gitpick --fast'
 
 # ---- Pacman ---- #
 # Resolve 'pacman in use' error
@@ -143,9 +144,6 @@ alias reload-sxhkd='pkill -USR1 -x sxhkd'
 
 # --- ffmpeg --- #
 alias ffmpeg='ffmpeg -hide_banner'
-
-# --- shlorem --- #
-alias lorem='shlorem'
 
 # --- mancat --- #
 alias mancat='man --pager="bat --paging=never --style=plain --color=auto --language=man"'

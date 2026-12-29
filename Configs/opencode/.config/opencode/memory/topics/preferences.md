@@ -115,3 +115,9 @@
   date: 2026-12-27
   tags: [shell, timeout, app execution]
   fact: Always run the app with an explicit timeout so it cannot hang forever; user AFK sessions authorize incremental commits and small-wins-first execution.
+
+- id: hellix-blood-path
+  date: 2026-12-29
+  tags: [blood,path,hellix]
+  project: hellix
+  fact: In /home/othman/work/forks/hellix, `blood` is already on PATH (~/.blood/bin). Never prefix shell commands with `export PATH="$HOME/.blood/bin:$PATH";`.

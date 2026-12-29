@@ -14,6 +14,10 @@
         ".cts"
       ]
     },
+    "blood": {
+      "command": ["blood", "lsp"],
+      "extensions": [".blood"]
+    },
     "rust": {
       "command": ["rust-analyzer"],
       "extensions": [".rs"],
@@ -270,7 +274,7 @@
     }
   },
   "plugins": [
-    "cc-safety-net@latest",
+    // "cc-safety-net@latest",
     "opencode-handoff@latest",
     "envsitter-guard@latest", // prevents agents/tools from reading or editing sensitive .env* files
     "@nandoblanco/opencode-local-memory@latest",

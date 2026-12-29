@@ -34,6 +34,7 @@ arduino-language-server
 aria2
 ark
 ascii
+asciinema
 astyle
 atomicparsley
 atuin

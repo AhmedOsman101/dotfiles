@@ -1215,5 +1215,11 @@
   "workbench.secondarySideBar.defaultVisibility": "hidden",
   "workbench.settings.showAISearchToggle": true,
   "workbench.startupEditor": "none",
-  "shellCompletion.scanUnknownCommands": true
+  "shellCompletion.scanUnknownCommands": true,
+  "blood.compiler.path": "/home/othman/.blood/bin/blood",
+  "blood.lint.onSave": true,
+  "blood.server.backend": "compiler",
+  "blood.server.path": "/home/othman/.blood/bin/blood",
+  "bloodier.compilerPath": "/home/othman/.blood/bin/blood",
+  "bloodier.languageServer": "on"
 }
