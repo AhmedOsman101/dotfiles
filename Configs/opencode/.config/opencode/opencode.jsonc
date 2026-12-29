@@ -359,6 +359,87 @@
           "tool_call": true
         }
       }
+    },
+    "omniroute": {
+      "name": "Omniroute",
+      "npm": "@ai-sdk/openai-compatible",
+      "options": {
+        "baseURL": "http://localhost:20128/v1",
+        "apiKey": "{env:OMNIROUTE_API_KEY}"
+      },
+      "models": {
+        "auto/best-free": {
+          "name": "auto/best-free",
+          "limit": {
+            "context": 1048576,
+            "output": 131072
+          },
+          "reasoning": true,
+          "tool_call": true
+        },
+        "auto/coding:free": {
+          "name": "auto/coding:free",
+          "limit": {
+            "context": 1048576,
+            "output": 131072
+          },
+          "reasoning": true,
+          "tool_call": true
+        },
+        "kc/kilo-auto/free": {
+          "name": "Kilo Auto Free",
+          "limit": {
+            "context": 1048576,
+            "output": 131072
+          },
+          "reasoning": true,
+          "tool_call": true,
+
+          "modalities": {
+            "input": ["text"],
+            "output": ["text"]
+          }
+        },
+        "nvidia/moonshotai/kimi-k3.1-pro": {
+          "name": "nvidia/moonshotai/kimi-k3.1-pro",
+          "limit": {
+            "context": 1000000,
+            "output": 16384
+          },
+          "reasoning": true,
+          "tool_call": true,
+          "modalities": {
+            "input": ["text"],
+            "output": ["text"]
+          }
+        },
+        "gemini/gemini-4-helium": {
+          "name": "Gemini 4 Helium",
+          "limit": {
+            "context": 1048576,
+            "output": 65536
+          },
+          "reasoning": true,
+          "tool_call": true,
+          "modalities": {
+            "input": ["text", "image", "video", "audio", "pdf"],
+            "output": ["text"]
+          }
+        },
+        "gemini/gemini-4-hydrogen": {
+          "name": "Gemini 4 Hydrogen",
+          "limit": {
+            "context": 1048576,
+            "output": 65536
+          },
+          "reasoning": true,
+          "tool_call": true,
+          "modalities": {
+            "input": ["text", "image", "video", "audio", "pdf"],
+            "output": ["text"]
+          }
+        }
+      }
     }
   }
 }
